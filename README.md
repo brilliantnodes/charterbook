@@ -2,7 +2,7 @@
 
 **An investment fund whose rules are code.** Who can move the money, who may invest and how you are paid when you leave are written in Gno and enforced by the fund itself, live on the gno.land Onyx testnet. The manager can never move money alone. A screening agent checks each wallet that asks to invest, but it can only recommend: a human compliance officer decides. Every investor gets contract notes and monthly and annual statements, drawn by the same code.
 
-▶ **Demo video (2½ min):** [youtu.be/4RILIMAJi90](https://youtu.be/4RILIMAJi90)
+▶ **Demo video (2½ min):** [youtu.be/4RILlMAJi90](https://youtu.be/4RILlMAJi90)
 📄 **Article:** [When the prospectus runs: building a fund whose rules are code on gno.land](https://medium.com/@brilliantnodes/when-the-prospectus-runs-building-a-fund-whose-rules-are-code-on-gno-land-825f822a0aff)
 🧪 **Try it yourself:** [the sandbox fund](#try-it-yourself), about 5 minutes of commands, and your own contract note about 10 minutes later
 🔎 **The entry fund, live:** [factsheet](https://onyx.testnets.gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook15/fund) · [trail](https://onyx.testnets.gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook15/fund:trail) · [source](https://onyx.testnets.gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook15/fund$source)

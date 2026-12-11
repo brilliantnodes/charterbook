@@ -67,7 +67,7 @@ Charterbook is a test deployment: a fictional fund, test tokens without value an
 
 ## Try it yourself
 
-- Demo video: https://youtu.be/4RILIMAJi90
+- Demo video: https://youtu.be/4RILlMAJi90
 - Code, step-by-step guide and evidence: https://github.com/brilliantnodes/charterbook
 - Live fund: https://onyx.testnets.gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook15/fund
 
