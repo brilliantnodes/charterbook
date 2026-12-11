@@ -1,0 +1,11 @@
+Copyright (c) 2026 Brilliant Nodes.
+
+The code in this directory (the fundmath, tusd, fund and fund/nominee packages) is deployed on the
+gno.land network and is licensed under the GNO Network General Public License (GNO GPL), as the
+gno.land Contributor License Agreement requires. Full terms: https://gno.land/license
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without
+even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNO GPL
+for more details.
+
+Test deployment: fictional fund and parties, test tokens without value, unaudited code, not an offer.

@@ -1,0 +1,24 @@
+# Charterbook v15 on Onyx (charterbook15): code on chain vs src_v15 (07 Dec 2026 22:12 UTC, tools/chain_check_v3.py)
+
+identical  gno.land/p/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook15/fundmath/fundmath.gno
+identical  gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook15/tusd/tusd.gno
+identical  gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook15/fund/api.gno
+identical  gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook15/fund/audit.gno
+identical  gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook15/fund/board.gno
+identical  gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook15/fund/compliance.gno
+identical  gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook15/fund/dealing.gno
+identical  gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook15/fund/lists.gno
+identical  gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook15/fund/nav.gno
+identical  gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook15/fund/notes.gno
+identical  gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook15/fund/outflow.gno
+identical  gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook15/fund/render.gno
+identical  gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook15/fund/requests.gno
+identical  gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook15/fund/roles.gno
+identical  gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook15/fund/settle.gno
+identical  gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook15/fund/setup.gno
+identical  gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook15/fund/state.gno
+identical  gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook15/fund/stray.gno
+identical  gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook15/fund/terms.gno
+identical  gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook15/fund/nominee/nominee.gno
+
+20 files identical to src_v15 (import paths mapped to g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook15), 0 different

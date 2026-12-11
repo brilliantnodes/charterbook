@@ -1,0 +1,541 @@
+# Charterbook v12 test run, gno develop (v1.8.0-rc.1 module), 04 Dec 2026 00:54 Dubai
+# command: SRC=src_v12 tools/gno_test_v2.sh -v
+=== RUN   TestMulDivRounding
+--- PASS: TestMulDivRounding (0.00s)
+--- GAS:  483584
+=== RUN   TestMulDivWide
+--- PASS: TestMulDivWide (0.00s)
+--- GAS:  425793
+=== RUN   TestMulDivPanics
+--- PASS: TestMulDivPanics (0.00s)
+--- GAS:  560730
+=== RUN   TestManagementFeeOneYear
+--- PASS: TestManagementFeeOneYear (0.00s)
+--- GAS:  473497
+=== RUN   TestAnnualChargeRoundsDown
+--- PASS: TestAnnualChargeRoundsDown (0.00s)
+--- GAS:  418622
+=== RUN   TestAnnualChargeZeroCases
+--- PASS: TestAnnualChargeZeroCases (0.00s)
+--- GAS:  392525
+=== RUN   TestAnnualChargeRange
+--- PASS: TestAnnualChargeRange (0.00s)
+--- GAS:  473589
+=== RUN   TestSharesForSubscriptionAtPar
+--- PASS: TestSharesForSubscriptionAtPar (0.00s)
+--- GAS:  411312
+=== RUN   TestSharesForSubscriptionAtNAV
+--- PASS: TestSharesForSubscriptionAtNAV (0.00s)
+--- GAS:  430984
+=== RUN   TestSharesForSubscriptionPanics
+--- PASS: TestSharesForSubscriptionPanics (0.00s)
+--- GAS:  415961
+=== RUN   TestSharesToCancelRoundsUp
+--- PASS: TestSharesToCancelRoundsUp (0.00s)
+--- GAS:  481352
+=== RUN   TestValueOf
+--- PASS: TestValueOf (0.00s)
+--- GAS:  447616
+=== RUN   TestRoundTripNeverGainsValue
+--- PASS: TestRoundTripNeverGainsValue (0.00s)
+--- GAS:  623580
+=== RUN   TestClassifyPartial
+--- PASS: TestClassifyPartial (0.00s)
+--- GAS:  375103
+=== RUN   TestClassifyFull
+--- PASS: TestClassifyFull (0.00s)
+--- GAS:  388996
+=== RUN   TestClassifyHugeLotsNoOverflow
+--- PASS: TestClassifyHugeLotsNoOverflow (0.00s)
+--- GAS:  359492
+=== RUN   TestClassifyPanics
+--- PASS: TestClassifyPanics (0.00s)
+--- GAS:  420448
+=== RUN   TestGateAllFit
+--- PASS: TestGateAllFit (0.00s)
+--- GAS:  457076
+=== RUN   TestGateProRataWholeLots
+--- PASS: TestGateProRataWholeLots (0.00s)
+--- GAS:  608456
+=== RUN   TestGateRound2FavoursEmptyHanded
+--- PASS: TestGateRound2FavoursEmptyHanded (0.00s)
+--- GAS:  606677
+=== RUN   TestGateDeferredServedFirst
+--- PASS: TestGateDeferredServedFirst (0.00s)
+--- GAS:  465302
+=== RUN   TestGateFullExitKeepsMinimumUntilItFits
+--- PASS: TestGateFullExitKeepsMinimumUntilItFits (0.00s)
+--- GAS:  602792
+=== RUN   TestGateLastExitPaidFromCash
+--- PASS: TestGateLastExitPaidFromCash (0.00s)
+--- GAS:  496345
+=== RUN   TestGateLastExitNeedsCash
+--- PASS: TestGateLastExitNeedsCash (0.00s)
+--- GAS:  493616
+=== RUN   TestGateLastExitOnePerPeriod
+--- PASS: TestGateLastExitOnePerPeriod (0.00s)
+--- GAS:  440326
+=== RUN   TestGateNeverExceedsCapacityOrAsk
+--- PASS: TestGateNeverExceedsCapacityOrAsk (0.00s)
+--- GAS:  10694160
+=== RUN   TestGatePanics
+--- PASS: TestGatePanics (0.00s)
+--- GAS:  495072
+=== RUN   TestPerformanceFeePerShare
+--- PASS: TestPerformanceFeePerShare (0.00s)
+--- GAS:  452330
+=== RUN   TestBlendHWM
+--- PASS: TestBlendHWM (0.00s)
+--- GAS:  563723
+=== RUN   TestFindingTwoNearMinimumExitsArePaid
+--- PASS: TestFindingTwoNearMinimumExitsArePaid (0.00s)
+--- GAS:  725215
+=== RUN   TestLastExitPrefersCarriedRequests
+--- PASS: TestLastExitPrefersCarriedRequests (0.00s)
+--- GAS:  599454
+=== RUN   TestLastExitSkipsWhatCashCannotCover
+--- PASS: TestLastExitSkipsWhatCashCannotCover (0.00s)
+--- GAS:  445913
+=== RUN   TestLastExitOnlyForRestsBelowLotPlusMinimum
+--- PASS: TestLastExitOnlyForRestsBelowLotPlusMinimum (0.00s)
+--- GAS:  442436
+=== RUN   TestLastExitNeverPaysPartialRequests
+--- PASS: TestLastExitNeverPaysPartialRequests (0.00s)
+--- GAS:  417470
+=== RUN   TestEveryNearMinimumExitIsPaidInTurn
+--- PASS: TestEveryNearMinimumExitIsPaidInTurn (0.00s)
+--- GAS:  4079817
+=== RUN   TestLastExitAboveTheGateIsBounded
+--- PASS: TestLastExitAboveTheGateIsBounded (0.00s)
+--- GAS:  2345683
+ok      ./fundmath 	1.59s
+=== RUN   TestTokenIdentity
+--- PASS: TestTokenIdentity (0.00s)
+--- GAS:  359022
+=== RUN   TestFaucetGivesTenLotsWithCooldown
+--- PASS: TestFaucetGivesTenLotsWithCooldown (0.00s)
+--- GAS:  3311470
+=== RUN   TestApproveAndTransfer
+--- PASS: TestApproveAndTransfer (0.00s)
+--- GAS:  5083072
+=== RUN   TestIssuerDesk
+--- PASS: TestIssuerDesk (0.00s)
+--- GAS:  6496955
+=== RUN   TestRedeemBurns
+--- PASS: TestRedeemBurns (0.00s)
+--- GAS:  2898355
+=== RUN   TestSetIssuerOwnerOnly
+--- PASS: TestSetIssuerOwnerOnly (0.00s)
+--- GAS:  4035162
+=== RUN   TestRenderPages
+--- PASS: TestRenderPages (0.00s)
+--- GAS:  9036246
+=== RUN   TestFmtAmount
+--- PASS: TestFmtAmount (0.00s)
+--- GAS:  894687
+ok      ./tusd 	1.73s
+=== RUN   TestSuspensionNeedsTwoKeysAndANumber
+--- PASS: TestSuspensionNeedsTwoKeysAndANumber (0.09s)
+--- GAS:  49261897
+=== RUN   TestSuspensionEndsByItself
+--- PASS: TestSuspensionEndsByItself (0.07s)
+--- GAS:  48220296
+=== RUN   TestSuspendedPeriodDealsNothing
+--- PASS: TestSuspendedPeriodDealsNothing (0.18s)
+--- GAS:  71869444
+=== RUN   TestLiftSuspensionWithTwoKeys
+--- PASS: TestLiftSuspensionWithTwoKeys (0.10s)
+--- GAS:  49877810
+=== RUN   TestSuspensionProposalExpiresWithItsPeriod
+--- PASS: TestSuspensionProposalExpiresWithItsPeriod (0.12s)
+--- GAS:  59069352
+=== RUN   TestDeclineSuspensionEitherKey
+--- PASS: TestDeclineSuspensionEitherKey (0.09s)
+--- GAS:  47639407
+=== RUN   TestCompelRedemptionOfficerOnly
+--- PASS: TestCompelRedemptionOfficerOnly (0.10s)
+--- GAS:  97666708
+=== RUN   TestCompulsoryRedemptionIsPaidInFull
+--- PASS: TestCompulsoryRedemptionIsPaidInFull (0.19s)
+--- GAS:  63039707
+=== RUN   TestCompelTurnsAnOpenRequestCompulsory
+--- PASS: TestCompelTurnsAnOpenRequestCompulsory (0.09s)
+--- GAS:  49103273
+=== RUN   TestMinimumHoldingNeedsNoticeAndTwoKeys
+--- PASS: TestMinimumHoldingNeedsNoticeAndTwoKeys (0.06s)
+--- GAS:  46395345
+=== RUN   TestWindDownNeedsTwoKeysInTheSamePeriod
+--- PASS: TestWindDownNeedsTwoKeysInTheSamePeriod (0.08s)
+--- GAS:  53445878
+=== RUN   TestWindDownProposalExpiresWithItsPeriod
+--- PASS: TestWindDownProposalExpiresWithItsPeriod (0.08s)
+--- GAS:  59243573
+=== RUN   TestWithdrawAndDeclineWindDown
+--- PASS: TestWithdrawAndDeclineWindDown (0.11s)
+--- GAS:  49421941
+=== RUN   TestClosureOnlyAfterAWindDown
+--- PASS: TestClosureOnlyAfterAWindDown (0.06s)
+--- GAS:  46872217
+=== RUN   TestStraySweptThenRefundedWithTwoKeys
+--- PASS: TestStraySweptThenRefundedWithTwoKeys (0.07s)
+--- GAS:  59937745
+=== RUN   TestStrayRefundCannotTouchBookedCash
+--- PASS: TestStrayRefundCannotTouchBookedCash (0.06s)
+--- GAS:  49361380
+=== RUN   TestAuditorRecordsEachEndedYearOnce
+--- PASS: TestAuditorRecordsEachEndedYearOnce (0.07s)
+--- GAS:  184905952
+=== RUN   TestAgentCallsNeedASessionKey
+--- PASS: TestAgentCallsNeedASessionKey (0.02s)
+--- GAS:  18987942
+=== RUN   TestOnlyTheOfficerDecides
+--- PASS: TestOnlyTheOfficerDecides (0.02s)
+--- GAS:  18745047
+=== RUN   TestDecideWalletEligibleWithExpiry
+--- PASS: TestDecideWalletEligibleWithExpiry (0.03s)
+--- GAS:  50292680
+=== RUN   TestDecideWalletNotEligible
+--- PASS: TestDecideWalletNotEligible (0.02s)
+--- GAS:  20646672
+=== RUN   TestDecideWalletRefusals
+--- PASS: TestDecideWalletRefusals (0.04s)
+--- GAS:  20188177
+=== RUN   TestRestrictAndLift
+--- PASS: TestRestrictAndLift (0.08s)
+--- GAS:  51430888
+=== RUN   TestApproveNeedsEligibility
+--- PASS: TestApproveNeedsEligibility (0.03s)
+--- GAS:  23702986
+=== RUN   TestRejectRefundsAtOnce
+--- PASS: TestRejectRefundsAtOnce (0.03s)
+--- GAS:  25333254
+=== RUN   TestRestrictedSubscriptionIsHeldNotRefunded
+--- PASS: TestRestrictedSubscriptionIsHeldNotRefunded (0.02s)
+--- GAS:  24513812
+=== RUN   TestRestrictedOrdersAreNotDealt
+--- PASS: TestRestrictedOrdersAreNotDealt (0.08s)
+--- GAS:  60196847
+=== RUN   TestScreeningTotalsCounted
+--- PASS: TestScreeningTotalsCounted (0.03s)
+--- GAS:  62797954
+=== RUN   TestNoComplianceDecisionOnASubAccount
+--- PASS: TestNoComplianceDecisionOnASubAccount (0.02s)
+--- GAS:  17914179
+=== RUN   TestSubscribeWholeLotsOnly
+--- PASS: TestSubscribeWholeLotsOnly (0.02s)
+--- GAS:  25371439
+=== RUN   TestSubscribeRefusesRolesAndFundAccounts
+--- PASS: TestSubscribeRefusesRolesAndFundAccounts (0.02s)
+--- GAS:  19272460
+=== RUN   TestSubscribeNeedsAllowance
+--- PASS: TestSubscribeNeedsAllowance (0.02s)
+--- GAS:  19944412
+=== RUN   TestOneSubscriptionInEscrowAtATime
+--- PASS: TestOneSubscriptionInEscrowAtATime (0.03s)
+--- GAS:  23874213
+=== RUN   TestCancelPendingSubscription
+--- PASS: TestCancelPendingSubscription (0.08s)
+--- GAS:  24675110
+=== RUN   TestCancelOnlyYourOwn
+--- PASS: TestCancelOnlyYourOwn (0.05s)
+--- GAS:  28375992
+=== RUN   TestAcceptedSubscriptionIsIrrevocable
+--- PASS: TestAcceptedSubscriptionIsIrrevocable (0.03s)
+--- GAS:  24662586
+=== RUN   TestAcceptedSubscriptionComesBackIfNoLongerEligible
+--- PASS: TestAcceptedSubscriptionComesBackIfNoLongerEligible (0.03s)
+--- GAS:  27662113
+=== RUN   TestRefundExpiredAfterTwoPeriods
+--- PASS: TestRefundExpiredAfterTwoPeriods (0.07s)
+--- GAS:  59941513
+=== RUN   TestPendingSubscriptionIsNotDealt
+--- PASS: TestPendingSubscriptionIsNotDealt (0.05s)
+--- GAS:  43048645
+=== RUN   TestRedemptionRequestRules
+--- PASS: TestRedemptionRequestRules (0.06s)
+--- GAS:  73663710
+=== RUN   TestNoRedemptionWhileSubscriptionInEscrow
+--- PASS: TestNoRedemptionWhileSubscriptionInEscrow (0.05s)
+--- GAS:  38200717
+=== RUN   TestWithdrawSubscriptionOnlyAfterTheInvestorAsks
+--- PASS: TestWithdrawSubscriptionOnlyAfterTheInvestorAsks (0.10s)
+--- GAS:  54384085
+=== RUN   TestWithdrawRedemptionOnlyAfterTheInvestorAsks
+--- PASS: TestWithdrawRedemptionOnlyAfterTheInvestorAsks (0.06s)
+--- GAS:  51668779
+=== RUN   TestAskInAnEarlierPeriodDoesNotCount
+--- PASS: TestAskInAnEarlierPeriodDoesNotCount (0.06s)
+--- GAS:  44740608
+=== RUN   TestAskToWithdrawNeedsAnOrder
+--- PASS: TestAskToWithdrawNeedsAnOrder (0.03s)
+--- GAS:  20315795
+=== RUN   TestOrdersOnlyWhileOpen
+--- PASS: TestOrdersOnlyWhileOpen (0.04s)
+--- GAS:  29792417
+=== RUN   TestClosedToSubscriptions
+--- PASS: TestClosedToSubscriptions (0.03s)
+--- GAS:  24536832
+=== RUN   TestStalledPeriodLetsSubscribersOut
+--- PASS: TestStalledPeriodLetsSubscribersOut (0.07s)
+--- GAS:  47051280
+=== RUN   TestNearMinimumExitsNeverWaitForGood
+--- PASS: TestNearMinimumExitsNeverWaitForGood (0.29s)
+--- GAS:  176819587
+=== RUN   TestTermsShowTheV12Rule
+--- PASS: TestTermsShowTheV12Rule (0.08s)
+--- GAS:  213045815
+=== RUN   TestTwoPeriodsLikeTheLiveDemo
+--- PASS: TestTwoPeriodsLikeTheLiveDemo (0.11s)
+--- GAS:  110515756
+=== RUN   TestReplaysTheLiveChain
+--- PASS: TestReplaysTheLiveChain (0.25s)
+--- GAS:  358949099
+=== RUN   TestCutOffAdministratorOrAnyoneLate
+--- PASS: TestCutOffAdministratorOrAnyoneLate (0.02s)
+--- GAS:  33524133
+=== RUN   TestOnlyTheAdministratorProposesTheNAV
+--- PASS: TestOnlyTheAdministratorProposesTheNAV (0.02s)
+--- GAS:  17338956
+=== RUN   TestOnlyTheReviewerApprovesTheNAV
+--- PASS: TestOnlyTheReviewerApprovesTheNAV (0.03s)
+--- GAS:  19115323
+=== RUN   TestMarksMustListEveryInstrumentOnce
+--- PASS: TestMarksMustListEveryInstrumentOnce (0.02s)
+--- GAS:  19743312
+=== RUN   TestProposalNumberMustMatch
+--- PASS: TestProposalNumberMustMatch (0.03s)
+--- GAS:  23073864
+=== RUN   TestRejectSendsBackToCutOff
+--- PASS: TestRejectSendsBackToCutOff (0.03s)
+--- GAS:  41194988
+=== RUN   TestLargeMoveNeedsAcknowledgement
+--- PASS: TestLargeMoveNeedsAcknowledgement (0.09s)
+--- GAS:  57892532
+=== RUN   TestFeesAccrueOnTimeAndCapAtOnePeriod
+--- PASS: TestFeesAccrueOnTimeAndCapAtOnePeriod (0.07s)
+--- GAS:  55766252
+=== RUN   TestFirstPeriodHasNoFeesAndParPrice
+--- PASS: TestFirstPeriodHasNoFeesAndParPrice (0.06s)
+--- GAS:  28012386
+=== RUN   TestNomineeConfirmsItselfBeforeLaunch
+--- PASS: TestNomineeConfirmsItselfBeforeLaunch (0.05s)
+--- GAS:  21779446
+=== RUN   TestOnlyTheNomineeRealmPlacesSubAccountOrders
+--- PASS: TestOnlyTheNomineeRealmPlacesSubAccountOrders (0.03s)
+--- GAS:  25987206
+=== RUN   TestSubAccountSubscriptionIsPreApprovedAndDealt
+--- PASS: TestSubAccountSubscriptionIsPreApprovedAndDealt (0.06s)
+--- GAS:  80523191
+=== RUN   TestNoInvestorWalletInTheNomineeRegister
+--- PASS: TestNoInvestorWalletInTheNomineeRegister (0.05s)
+--- GAS:  50659337
+=== RUN   TestRegisteredSubAccountRefusesComplianceDecisions
+--- PASS: TestRegisteredSubAccountRefusesComplianceDecisions (0.03s)
+--- GAS:  24697325
+=== RUN   TestAddressWithAStatusCannotBecomeASubAccount
+--- PASS: TestAddressWithAStatusCannotBecomeASubAccount (0.03s)
+--- GAS:  28174560
+=== RUN   TestRestrictedNomineeHoldsAllItsOrders
+--- PASS: TestRestrictedNomineeHoldsAllItsOrders (0.04s)
+--- GAS:  35958719
+=== RUN   TestSubAccountRedemptionPaysTheNominee
+--- PASS: TestSubAccountRedemptionPaysTheNominee (0.09s)
+--- GAS:  68712377
+=== RUN   TestNomineeCancelOnlyInAStalledPeriod
+--- PASS: TestNomineeCancelOnlyInAStalledPeriod (0.15s)
+--- GAS:  39282255
+=== RUN   TestSubAccountIdMustBe64Hex
+--- PASS: TestSubAccountIdMustBe64Hex (0.03s)
+--- GAS:  20976002
+=== RUN   TestOutflowNeedsTwoKeys
+--- PASS: TestOutflowNeedsTwoKeys (0.08s)
+--- GAS:  51421527
+=== RUN   TestOnlyTheManagerProposesOutflows
+--- PASS: TestOnlyTheManagerProposesOutflows (0.07s)
+--- GAS:  48003222
+=== RUN   TestOutflowNeedsASettledNAV
+--- PASS: TestOutflowNeedsASettledNAV (0.02s)
+--- GAS:  16378759
+=== RUN   TestOutflowPeriodCap
+--- PASS: TestOutflowPeriodCap (0.08s)
+--- GAS:  52991072
+=== RUN   TestOutflowConcentrationLimit
+--- PASS: TestOutflowConcentrationLimit (0.08s)
+--- GAS:  50012414
+=== RUN   TestOutflowValidOnlyInItsPeriod
+--- PASS: TestOutflowValidOnlyInItsPeriod (0.11s)
+--- GAS:  60967493
+=== RUN   TestCancelOutflowEitherKey
+--- PASS: TestCancelOutflowEitherKey (0.07s)
+--- GAS:  52034028
+=== RUN   TestReceiptNeedsTwoKeysAndTheMoney
+--- PASS: TestReceiptNeedsTwoKeysAndTheMoney (0.08s)
+--- GAS:  54667953
+=== RUN   TestReceiptRefusedWithoutTheMoney
+--- PASS: TestReceiptRefusedWithoutTheMoney (0.06s)
+--- GAS:  49883964
+=== RUN   TestReceiptRefusedWithNoOwners
+--- PASS: TestReceiptRefusedWithNoOwners (0.01s)
+--- GAS:  15814468
+=== RUN   TestExpenseAdministratorProposesReviewerPays
+--- PASS: TestExpenseAdministratorProposesReviewerPays (0.11s)
+--- GAS:  51555333
+=== RUN   TestExpenseNotMoreThanFreeCash
+--- PASS: TestExpenseNotMoreThanFreeCash (0.09s)
+--- GAS:  49361263
+=== RUN   TestProposalLimitPerPeriod
+--- PASS: TestProposalLimitPerPeriod (0.17s)
+--- GAS:  86718318
+=== RUN   TestEveryPageHasTheTestBanner
+--- PASS: TestEveryPageHasTheTestBanner (0.17s)
+--- GAS:  513635959
+=== RUN   TestUnknownPathsAndPages
+--- PASS: TestUnknownPathsAndPages (0.02s)
+--- GAS:  15635155
+=== RUN   TestMemorandumHashIsShownAndStable
+--- PASS: TestMemorandumHashIsShownAndStable (0.13s)
+--- GAS:  207090783
+=== RUN   TestMemorandumHashIsPinned
+--- PASS: TestMemorandumHashIsPinned (0.00s)
+--- GAS:  3691621
+=== RUN   TestTermsPageShowsTheEnforcedFigures
+--- PASS: TestTermsPageShowsTheEnforcedFigures (0.10s)
+--- GAS:  430942951
+=== RUN   TestTrailPagesNewestFirst
+--- PASS: TestTrailPagesNewestFirst (0.09s)
+--- GAS:  132512779
+=== RUN   TestContractNotesAndStatement
+--- PASS: TestContractNotesAndStatement (0.09s)
+--- GAS:  119380657
+=== RUN   TestNotePagesRefuseBadInput
+--- PASS: TestNotePagesRefuseBadInput (0.06s)
+--- GAS:  49042500
+=== RUN   TestHistoryShowsEachPeriod
+--- PASS: TestHistoryShowsEachPeriod (0.10s)
+--- GAS:  83809060
+=== RUN   TestDeskListsOpenProposals
+--- PASS: TestDeskListsOpenProposals (0.10s)
+--- GAS:  61868552
+=== RUN   TestListsPageWithoutSnapshots
+--- PASS: TestListsPageWithoutSnapshots (0.02s)
+--- GAS:  48244246
+=== RUN   TestFactsheetNamesTheOracles
+--- PASS: TestFactsheetNamesTheOracles (0.04s)
+--- GAS:  164276253
+=== RUN   TestSettleRefusesBadBatchSizes
+--- PASS: TestSettleRefusesBadBatchSizes (0.02s)
+--- GAS:  20205925
+=== RUN   TestSettleInSmallBatchesGivesTheSameResult
+--- PASS: TestSettleInSmallBatchesGivesTheSameResult (0.20s)
+--- GAS:  119970000
+=== RUN   TestGateLimitsRedemptionsToTenPercent
+--- PASS: TestGateLimitsRedemptionsToTenPercent (0.29s)
+--- GAS:  197233945
+=== RUN   TestCarriedRequestsAreServedFirst
+--- PASS: TestCarriedRequestsAreServedFirst (0.27s)
+--- GAS:  177460588
+=== RUN   TestPartialRedemptionInWholeLots
+--- PASS: TestPartialRedemptionInWholeLots (0.13s)
+--- GAS:  92024490
+=== RUN   TestRedemptionBelowMinimumBecomesFullExit
+--- PASS: TestRedemptionBelowMinimumBecomesFullExit (0.09s)
+--- GAS:  64615055
+=== RUN   TestRedemptionDealtNextPeriodOnly
+--- PASS: TestRedemptionDealtNextPeriodOnly (0.04s)
+--- GAS:  34371115
+=== RUN   TestManagerFeesPaidAtSettlement
+--- PASS: TestManagerFeesPaidAtSettlement (0.07s)
+--- GAS:  60212553
+=== RUN   TestPerformanceFeeOnlyAboveTheMark
+--- PASS: TestPerformanceFeeOnlyAboveTheMark (0.17s)
+--- GAS:  65012286
+=== RUN   TestCrystallisationAfterSixPeriods
+--- PASS: TestCrystallisationAfterSixPeriods (0.17s)
+--- GAS:  144303905
+=== RUN   TestLastInvestorExitWindsTheFundDown
+--- PASS: TestLastInvestorExitWindsTheFundDown (0.09s)
+--- GAS:  114990288
+=== RUN   TestWindDownPaysOutAndCloses
+--- PASS: TestWindDownPaysOutAndCloses (0.11s)
+--- GAS:  66732515
+=== RUN   TestRestrictedHolderPaymentIsSetAsideInAWindDown
+--- PASS: TestRestrictedHolderPaymentIsSetAsideInAWindDown (0.15s)
+--- GAS:  68782723
+=== RUN   TestOrphanMoneyStopsNewSubscriptions
+--- PASS: TestOrphanMoneyStopsNewSubscriptions (0.02s)
+--- GAS:  20715463
+=== RUN   TestSetupDeployerOnly
+--- PASS: TestSetupDeployerOnly (0.00s)
+--- GAS:  790116
+=== RUN   TestConfigureRejectsBadRoles
+--- PASS: TestConfigureRejectsBadRoles (0.00s)
+--- GAS:  5994560
+=== RUN   TestInstrumentRules
+--- PASS: TestInstrumentRules (0.02s)
+--- GAS:  4232074
+=== RUN   TestProviderRules
+--- PASS: TestProviderRules (0.00s)
+--- GAS:  956017
+=== RUN   TestLaunchChecks
+--- PASS: TestLaunchChecks (0.01s)
+--- GAS:  11917735
+=== RUN   TestLaunchRefusesRolePaidAsProvider
+--- PASS: TestLaunchRefusesRolePaidAsProvider (0.01s)
+--- GAS:  9124146
+=== RUN   TestLaunchRefusesOfficerPaid
+--- PASS: TestLaunchRefusesOfficerPaid (0.01s)
+--- GAS:  9943622
+=== RUN   TestLaunchRefusesInstrumentPaidToRole
+--- PASS: TestLaunchRefusesInstrumentPaidToRole (0.01s)
+--- GAS:  7843783
+=== RUN   TestLaunchOpensPeriodOneAndLocksSetup
+--- PASS: TestLaunchOpensPeriodOneAndLocksSetup (0.02s)
+--- GAS:  29060438
+=== RUN   TestCrystalliseMinDaysRange
+--- PASS: TestCrystalliseMinDaysRange (0.01s)
+--- GAS:  4961943
+=== RUN   TestNomineeMustBeSubRealm
+--- PASS: TestNomineeMustBeSubRealm (0.01s)
+--- GAS:  9391038
+=== RUN   TestConfirmNomineeOnlyFromItsRealm
+--- PASS: TestConfirmNomineeOnlyFromItsRealm (0.01s)
+--- GAS:  6768037
+=== RUN   TestRegisterAgentSessionRules
+--- PASS: TestRegisterAgentSessionRules (0.02s)
+--- GAS:  34270659
+=== RUN   TestIsRoleOrFundAccount
+--- PASS: TestIsRoleOrFundAccount (0.02s)
+--- GAS:  18993581
+ok      ./fund 	11.41s
+=== RUN   TestDeployerOnlySetUp
+--- PASS: TestDeployerOnlySetUp (0.00s)
+--- GAS:  2234091
+=== RUN   TestOperatorOnlyAfterLaunch
+--- PASS: TestOperatorOnlyAfterLaunch (0.00s)
+--- GAS:  3984647
+=== RUN   TestOperatorActionsRefusedWithoutOperator
+--- PASS: TestOperatorActionsRefusedWithoutOperator (0.00s)
+--- GAS:  2398785
+=== RUN   TestOnlyTheOfficerAttests
+--- PASS: TestOnlyTheOfficerAttests (0.00s)
+--- GAS:  2184698
+=== RUN   TestAgentBatchNeedsASessionKey
+--- PASS: TestAgentBatchNeedsASessionKey (0.00s)
+--- GAS:  2281047
+=== RUN   TestOrdersNeedTheOfficersAttestation
+--- PASS: TestOrdersNeedTheOfficersAttestation (0.00s)
+--- GAS:  2856082
+=== RUN   TestDepositWholeLotsIntoThePool
+--- PASS: TestDepositWholeLotsIntoThePool (0.00s)
+--- GAS:  3547849
+=== RUN   TestPaymentProposalRules
+--- PASS: TestPaymentProposalRules (0.00s)
+--- GAS:  7448384
+=== RUN   TestPageShowsTotalsOnly
+--- PASS: TestPageShowsTotalsOnly (0.00s)
+--- GAS:  26663333
+=== RUN   TestHelpers
+--- PASS: TestHelpers (0.00s)
+--- GAS:  2118905
+ok      ./nominee 	1.79s
+# exit status: 0

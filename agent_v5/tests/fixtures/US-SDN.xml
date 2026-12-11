@@ -1,0 +1,24 @@
+<?xml version="1.0" standalone="yes"?>
+<sdnList xmlns="https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/XML">
+  <publshInformation><Publish_Date>11/23/2026</Publish_Date><Record_Count>4</Record_Count></publshInformation>
+  <sdnEntry>
+    <uid>900001</uid><firstName>Halvard</firstName><lastName>MOREQUIN</lastName><sdnType>Individual</sdnType>
+    <akaList><aka><uid>1</uid><type>a.k.a.</type><category>strong</category><firstName>Halvar</firstName><lastName>MORQUIN</lastName></aka></akaList>
+    <idList><id><uid>2</uid><idType>Digital Currency Address - ETH</idType><idNumber>0x00000000000000000000000000000000000dEaD1</idNumber></id></idList>
+    <dateOfBirthList><dateOfBirthItem><uid>3</uid><dateOfBirth>14 Aug 1977</dateOfBirth></dateOfBirthItem></dateOfBirthList>
+    <nationalityList><nationality><uid>4</uid><country>Iceland</country></nationality></nationalityList>
+    <citizenshipList><citizenship><uid>5</uid><country>Norway</country></citizenship></citizenshipList>
+  </sdnEntry>
+  <sdnEntry>
+    <uid>900002</uid><lastName>BLACKFEN SHIPPING LTD.</lastName><sdnType>Entity</sdnType>
+    <addressList><address><uid>7</uid><city>Limassol</city><country>Cyprus</country></address></addressList>
+  </sdnEntry>
+  <sdnEntry>
+    <uid>900003</uid><lastName>GREY HERON</lastName><sdnType>Vessel</sdnType>
+    <idList><id><uid>6</uid><idType>Nationality of Registration</idType><idNumber>X</idNumber><idCountry>Panama</idCountry></id></idList>
+  </sdnEntry>
+  <sdnEntry>
+    <uid>900004</uid><firstName>Ivetta</firstName><lastName>SORRELWICK</lastName><sdnType>Individual</sdnType>
+    <dateOfBirthList><dateOfBirthItem><uid>7</uid><dateOfBirth>01 Jan 1961 to 31 Dec 1963</dateOfBirth></dateOfBirthItem></dateOfBirthList>
+  </sdnEntry>
+</sdnList>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Designations>
+  <DateGenerated>26/11/2026</DateGenerated>
+  <Designation>
+    <UniqueID>XXX0001</UniqueID>
+    <Names><Name><Name1>Pellam</Name1><Name2>Quist</Name2><Name6>ARROWSMEAD</Name6><NameType>Primary Name</NameType></Name></Names>
+    <IndividualEntityShip>Individual</IndividualEntityShip>
+    <IndividualDetails><Individual><DOBs><DOB>dd/mm/1958</DOB></DOBs><Nationalities><Nationality>Malta</Nationality></Nationalities></Individual></IndividualDetails>
+  <Addresses><Address><AddressCountry>Greece</AddressCountry></Address></Addresses>
+  </Designation>
+  <Designation>
+    <UniqueID>XXX0002</UniqueID>
+    <Names><Name><Name6>Saltmere Logistics</Name6><NameType>Primary Name</NameType></Name></Names>
+    <IndividualEntityShip>Entity</IndividualEntityShip>
+    <Addresses><Address><AddressLine1>Harbour Road</AddressLine1><AddressCountry>Malta</AddressCountry></Address></Addresses>
+  </Designation>
+  <Designation>
+    <UniqueID>XXX0003</UniqueID>
+    <Names><Name><Name6>Morning Wren</Name6><NameType>Primary Name</NameType></Name></Names>
+    <IndividualEntityShip>Ship</IndividualEntityShip>
+  </Designation>
+</Designations>

@@ -1,0 +1,6 @@
+[
+  {"id": "inv-clean", "wallet": "g1pw2ruhkd7vemkgljpee3scl5lgh2r2xme9wsrd", "name": "Tomas Varga Lindqvist", "dob": "1979-11-20", "nationality": "Sweden", "kind": "person"},
+  {"id": "inv-near", "wallet": "g16hn5rp5u4reurjpytce37vtx0d7qdgkryzxh8q", "name": "Ilaria Penhallow", "dob": "1984-03-02", "nationality": "Greece", "kind": "person"},
+  {"id": "inv-listed", "wallet": "g1e9tu07cuda80tvlueqm2wnaesqnyp7u4p5r7d4", "name": "Zorvan Kestrelmoor", "dob": "1971-04-09", "nationality": "Cyprus", "kind": "person"},
+  {"id": "sub-clean", "sub_account": "aaaa000000000000000000000000000000000000000000000000000000000002", "period": 2, "name": "Amara Okonkwo-Reyes", "dob": "1990-06-14", "nationality": "Nigeria", "kind": "person"}
+]

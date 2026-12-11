@@ -1,0 +1,436 @@
+PS C:\WINDOWS\system32> C:\Windows\System32\OpenSSH\ssh.exe -t -i <ssh-key> root@<server> "/opt/charterbook/keys/charterbook_live_demo_v5.sh"
+code at gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook checked: 18 files, the deployed bundle a8c98e7cd21a
+fund gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund (g1th52tuvhkfq7lgv5x2szr5d7enuxqtrf3tezkl); nominee g1h2srq9n2s2r4e4uv7qkd8xzj96gfu30uxd5cnl
+/opt/charterbook/agent/agent_v5_20261129_164944/bundle.tgz: OK
+resuming with the screening run /opt/charterbook/agent/runs/live_20261129_164944 (steps done: 47)
+
+======== A. set-up and launch
+[step A.1: done before, skipped]
+[step A.2: done before, skipped]
+[step A.3: done before, skipped]
+[step A.4: done before, skipped]
+[step A.5: done before, skipped]
+[step A.6: done before, skipped]
+[step A.7: done before, skipped]
+[step A.8: done before, skipped]
+[step A.9: done before, skipped]
+[step A.10: done before, skipped]
+[step A.11: done before, skipped]
+
+======== B. the screening agent's session key (created and registered by the officer)
+[step B.1: done before, skipped]
+[step B.2: done before, skipped]
+
+======== C. the agent posts list fingerprints and commitments (recommendations only)
+[step C.1: done before, skipped]
+[step C.2: done before, skipped]
+
+======== D. the compliance officer decides, with her own key
+[step D.1: done before, skipped]
+[step D.2: done before, skipped]
+[step D.3: done before, skipped]
+[step D.4: done before, skipped]
+[step D.5: done before, skipped]
+
+======== E. period 1: subscriptions
+[step E.1: done before, skipped]
+[step E.2: done before, skipped]
+[step E.3: done before, skipped]
+[step E.4: done before, skipped]
+[step E.5: done before, skipped]
+[step E.6: done before, skipped]
+[step E.7: done before, skipped]
+[step E.8: done before, skipped]
+[step E.9: done before, skipped]
+[step E.10: done before, skipped]
+--- the nominee: a deposit, a pseudonymous sub-account, the officer's batch attestation, the order
+[step E.11: done before, skipped]
+[step E.12: done before, skipped]
+[step E.13: done before, skipped]
+[step E.14: done before, skipped]
+[step E.15: done before, skipped]
+[step E.16: done before, skipped]
+[step E.17: done before, skipped]
+[step E.18: done before, skipped]
+[step E.19: done before, skipped]
+
+== page gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:notes/g1pw2ruhkd7vemkgljpee3scl5lgh2r2xme9wsrd
+# Contract notes
+
+> **Test deployment on the Onyx testnet.** Fictional fund and parties, test tokens without value. Not operated by any regulated firm. Unaudited code. Not an offer.
+
+[Factsheet](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund) · [Terms](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:terms) · [Memorandum](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:memorandum) · [Desk](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:desk) · [NAV history](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:history) · [Sanctions lists](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:lists) · [Trail](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:trail)
+
+> For information. Tax treatment depends on your country; confirm with your tax adviser. Test deployment: fictional fund, test tokens without value.
+
+Holder `g1pw2ruhkd7vemkgljpee3scl5lgh2r2xme9wsrd`. Newest first. Annual statement: `/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:statement/g1pw2ruhkd7vemkgljpee3scl5lgh2r2xme9wsrd/<year>`.
+
+| Note | Period | Date | Kind | Shares | Net tUSD | Gain or loss |
+|---:|---:|---|---|---:|---:|---:|
+| [1](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:note/1) | 1 | 2026-11-29 | Subscription | 200.000000 | 20,000.000000 | 0.000000 |
+
+
+======== F. period 2: an investment with two keys, a redemption
+[step F.1: done before, skipped]
+[step F.2: done before, skipped]
+[step F.3: done before, skipped]
+[step F.4: done before, skipped]
+[step F.5: done before, skipped]
+[step F.6: done before, skipped]
+[step F.7: done before, skipped]
+[step F.8: done before, skipped]
+
+======== G. pages
+
+== page gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:
+# Charterbook Demonstration Fund I
+
+> **Test deployment on the Onyx testnet.** Fictional fund and parties, test tokens without value. Not operated by any regulated firm. Unaudited code. Not an offer.
+
+[Factsheet](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund) · [Terms](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:terms) · [Memorandum](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:memorandum) · [Desk](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:desk) · [NAV history](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:history) · [Sanctions lists](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:lists) · [Trail](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:trail)
+
+A demonstration fund whose dealing terms are enforced by code. Investors subscribe and redeem in Test Dollar at a NAV that two parties have signed. A screening agent checks every investor against the public sanctions lists and may recommend, but never decide. Investors hold shares directly, or through the nominee, which keeps investor wallets out of the register.
+
+## Now
+
+- Dealing period: **3**, Open
+- Last approved NAV per share: **101.499989 tUSD**
+- NAV after the last settlement: 30,449.996906 tUSD
+- Shares in issue: 300.000000 (nominee: 1 sub-accounts, 100.000000 shares)
+- Cash (recorded): 14,849.996906 tUSD · in escrow: 0.000000 tUSD
+
+## Holdings
+
+| Instrument | Description | Book value (tUSD) |
+|---|---|---:|
+| NOTE-X | Note X, fictional 6\-month note | 15,600.000000 |
+| Cash | Test Dollar | 14,849.996906 |
+
+## Recent NAVs
+
+NAV is gross less the period's scheduled fees and anything still owed (expenses are paid when approved, before the NAV). Performance fees are charged after it: by cancelling the shares of the holders concerned, or in a wind-down in cash, out of each payment.
+
+| Period | Gross | Scheduled fees | NAV | NAV per share | Performance fees | Subscribed | Redeemed | Shares after |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2 | 40,600.000000 | 0.004126 | 40,599.995874 | 101.499989 | 29.999700 | 0.000000 | 10,119.999268 | 300.000000 |
+| 1 | 0.000000 | 0.000000 | 0.000000 | 100.000000 | 0.000000 | 40,000.000000 | 0.000000 | 400.000000 |
+
+[Full NAV history](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:history)
+
+## Oracles
+
+- Compliance officer: `g1rs9cd7vq5zfk7d7pmv7vtketdtu4m6sfje7a62`
+- Screening agent session: `g1gwnunxtlt4r6lwdwhjxwupd9fz2wdsj2humhw4`
+- Administrator: `g1h9xnjffeg9en4dklq4sn4ckg3ts6awdphwskll` · Independent valuation reviewer: `g1emnlnczlg3aka7wm00dwksytajf6t58xagtp6m`
+- Manager: `g1nk7qzlwjvnyj2pwhqr9vsdflnu5rld7ka050q9`
+- Nominee: [/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund/nominee](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund/nominee)
+- Direct-route compliance decisions with an agent screening on file: 3 · without: 3 (totals only)
+- Sanctions-list snapshots recorded: 6 ([lists](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:lists))
+- Auditor: `g1ey3q80zazc6crm0l9vu4uavh0c0vzd305jj8jt`
+
+## Invest directly
+
+1. Ask the compliance officer to find your wallet eligible.
+
+== page gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:notes/g16hn5rp5u4reurjpytce37vtx0d7qdgkryzxh8q
+# Contract notes
+
+> **Test deployment on the Onyx testnet.** Fictional fund and parties, test tokens without value. Not operated by any regulated firm. Unaudited code. Not an offer.
+
+[Factsheet](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund) · [Terms](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:terms) · [Memorandum](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:memorandum) · [Desk](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:desk) · [NAV history](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:history) · [Sanctions lists](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:lists) · [Trail](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:trail)
+
+> For information. Tax treatment depends on your country; confirm with your tax adviser. Test deployment: fictional fund, test tokens without value.
+
+Holder `g16hn5rp5u4reurjpytce37vtx0d7qdgkryzxh8q`. Newest first. Annual statement: `/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:statement/g16hn5rp5u4reurjpytce37vtx0d7qdgkryzxh8q/<year>`.
+
+| Note | Period | Date | Kind | Shares | Net tUSD | Gain or loss |
+|---:|---:|---|---|---:|---:|---:|
+| [4](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:note/4) | 2 | 2026-11-29 | Redemption | 100.000000 | 10,119.999268 | 119.999268 |
+| [2](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:note/2) | 1 | 2026-11-29 | Subscription | 100.000000 | 10,000.000000 | 0.000000 |
+
+== page gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:statement/g16hn5rp5u4reurjpytce37vtx0d7qdgkryzxh8q/2026
+# Annual statement 2026
+
+> **Test deployment on the Onyx testnet.** Fictional fund and parties, test tokens without value. Not operated by any regulated firm. Unaudited code. Not an offer.
+
+[Factsheet](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund) · [Terms](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:terms) · [Memorandum](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:memorandum) · [Desk](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:desk) · [NAV history](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:history) · [Sanctions lists](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:lists) · [Trail](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:trail)
+
+> For information. Tax treatment depends on your country; confirm with your tax adviser. Test deployment: fictional fund, test tokens without value.
+
+Fund: Charterbook Demonstration Fund I. Holder `g16hn5rp5u4reurjpytce37vtx0d7qdgkryzxh8q`. Average cost method.
+
+| Note | Date | Kind | Shares | Net tUSD | Performance fee | Gain or loss |
+|---:|---|---|---:|---:|---:|---:|
+| 2 | 2026-11-29 | Subscription | 100.000000 | 10,000.000000 | 0.000000 | 0.000000 |
+| 4 | 2026-11-29 | Redemption | 100.000000 | 10,119.999268 | 29.999700 | 119.999268 |
+
+- Subscribed in the year: 10,000.000000 tUSD
+- Received in the year (paid or set aside): 10,119.999268 tUSD
+- Performance fees charged in the year: 29.999700 tUSD
+- Realised gain or loss in the year: 119.999268 tUSD
+- Holding at the year end: 0.000000 shares, average cost 0.000000 tUSD per share
+
+
+== page gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:notes/sub/d992940011883f7cfa9415c314b581a8db05c34849056c4c9f09b69734de464c
+# Contract notes
+
+> **Test deployment on the Onyx testnet.** Fictional fund and parties, test tokens without value. Not operated by any regulated firm. Unaudited code. Not an offer.
+
+[Factsheet](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund) · [Terms](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:terms) · [Memorandum](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:memorandum) · [Desk](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:desk) · [NAV history](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:history) · [Sanctions lists](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:lists) · [Trail](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:trail)
+
+> For information. Tax treatment depends on your country; confirm with your tax adviser. Test deployment: fictional fund, test tokens without value.
+
+Holder `g1zjmqq9vt9mm8mlwpcwz5598jl8hhh7djqahnu0`. Newest first. Annual statement: `/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:statement/g1zjmqq9vt9mm8mlwpcwz5598jl8hhh7djqahnu0/<year>`.
+
+| Note | Period | Date | Kind | Shares | Net tUSD | Gain or loss |
+|---:|---:|---|---|---:|---:|---:|
+| [3](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:note/3) | 1 | 2026-11-29 | Subscription | 100.000000 | 10,000.000000 | 0.000000 |
+
+
+== page gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:lists
+# Sanctions lists
+
+> **Test deployment on the Onyx testnet.** Fictional fund and parties, test tokens without value. Not operated by any regulated firm. Unaudited code. Not an offer.
+
+[Factsheet](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund) · [Terms](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:terms) · [Memorandum](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:memorandum) · [Desk](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:desk) · [NAV history](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:history) · [Sanctions lists](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:lists) · [Trail](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:trail)
+
+The screening agent records each official list file it screens against. Download the file of that date from the official source and compare its SHA-256. No investor data is published here.
+
+## Latest
+
+| List | Published | SHA-256 | Recorded at height |
+|---|---|---|---:|
+| UN Security Council Consolidated List | 2026-11-29 | `2f6c132ab5521f92bcfd56714ddac49baf836f65680a159363c61b32931c8909` | 1504386 |
+| UAE Local Terrorist List | 2026-05-12 | `83d46617a1f9cc8045fbec031a98aac568f5fd7e6f8d9670a5b53606dd87f858` | 1504387 |
+| OFAC Specially Designated Nationals List | 2026-11-23 | `6ffb23f8c0b92518f15317010ec1d41a96bda876760690e5c76da8f38221e0a9` | 1504388 |
+| OFAC Consolidated (non-SDN) List | 2026-11-04 | `49e9298019d06631a29adf6a6726009c5da3c7b2ed4a71e86ba7e7d3d9422378` | 1504390 |
+| EU Financial Sanctions Files (consolidated list) | 2026-11-27 | `f12da5aeef57e6df3c80cf1f16aede5a70641d279f53553810bdb545820e7938` | 1504392 |
+| UK Sanctions List | 2026-11-26 | `872d05a1271ea5422498c56f466f3d6b42691f6686ef000f3337737a68e58323` | 1504393 |
+
+## All snapshots, newest first (page 1 of 1)
+
+| List | Published | SHA-256 | Height |
+|---|---|---|---:|
+| UK-SL | 2026-11-26 | `872d05a1271ea5422498c56f466f3d6b42691f6686ef000f3337737a68e58323` | 1504393 |
+
+== page gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund/nominee:
+# Charterbook nominee
+
+> **Test deployment on the Onyx testnet.** Fictional nominee, test tokens without value. Not operated by any regulated firm. Unaudited code. Not an offer.
+
+[Nominee](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund/nominee) · [Nominee trail](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund/nominee:trail) · [The fund](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund)
+
+Investors hold fund shares here through pseudonymous sub-accounts. The fund applies all its rules to each sub-account. No investor wallet appears in the fund's register and no compliance outcome is published. Deposits and payments between wallets and this nominee are public; privacy grows with the number of investors per period. Investors trust the operator and the fund's reviewer to pay the right wallet, as with a custodian.
+
+- Pool: 0.000000 tUSD (deposits not yet placed, and proceeds not yet paid)
+- Sub-accounts holding shares: 1 · shares: 100.000000
+- Deposits received: 1 (1 lots) · payments made: 0.000000 tUSD
+- Operator: `g1j929j5lwsmwwt4etnynmny0fl6k5gnpk76ue8v`
+
+## Compliance attestations
+
+Each is the compliance officer's statement that every sub-account in that period's batch was screened against the public sanctions lists and approved. The commitment covers the batch and the list snapshots used.
+
+| Period | Commitment | Agent screening on file | Height |
+|---:|---|---|---:|
+| 1 | `028fb95efff7af820c0962838dbb8a6cf6ed709dda93d2b026be061ca7b2115a` | yes | 1504422 |
+
+## Deposit
+
+Approve this nominee's address `g1h2srq9n2s2r4e4uv7qkd8xzj96gfu30uxd5cnl` on Test Dollar, then [deposit one lot](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund/nominee$help&func=Deposit&lots=1).
+
+
+== page gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:trail
+# Trail
+
+> **Test deployment on the Onyx testnet.** Fictional fund and parties, test tokens without value. Not operated by any regulated firm. Unaudited code. Not an offer.
+
+[Factsheet](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund) · [Terms](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:terms) · [Memorandum](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:memorandum) · [Desk](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:desk) · [NAV history](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:history) · [Sanctions lists](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:lists) · [Trail](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:trail)
+
+Every decision and settlement step, newest first. Page 1 of 2.
+
+| Height | Role | Event |
+|---:|---|---|
+| 1504450 | settlement | Period 2 settled: 0\.000000 tUSD subscribed, 10,119\.999268 tUSD redeemed, 300\.000000 shares in issue, NAV after settlement 30,449\.996906\. |
+| 1504450 | settlement | Performance fees on redemptions paid: 29\.999700 tUSD\. |
+| 1504450 | settlement | Redemption \#1: 10,119\.999268 tUSD paid, performance fee 29\.999700, 100\.000000 shares cancelled\. |
+| 1504450 | settlement | Fees paid: manager 0\.003994 \(management and set\-up costs\), administration 0\.000088, deposit bank 0\.000044\. |
+| 1504448 | reviewer | Period 2 NAV proposal 1 approved\. NAV per share 101\.499989\. |
+| 1504447 | administrator | Period 2 NAV proposal 1: gross 40,600\.000000, fees and expenses 0\.004126, NAV 40,599\.995874, NAV per share 101\.499989\. |
+| 1504443 | administrator | Period 2 cut\-off\. |
+| 1504440 | investor | Redemption request \#1: 1 lot\(s\), dealt from period 2\. |
+| 1504439 | reviewer | Outflow \#1 countersigned and paid: 15,000\.000000 tUSD to NOTE\-X\. |
+| 1504436 | manager | Outflow \#1 proposed: 15,000\.000000 tUSD to NOTE\-X\. |
+| 1504434 | settlement | Period 1 settled: 40,000\.000000 tUSD subscribed, 0\.000000 tUSD redeemed, 400\.000000 shares in issue, NAV after settlement 40,000\.000000\. |
+| 1504430 | settlement | Subscription \#3: 100\.000000 shares issued for 10,000\.000000 tUSD\. |
+| 1504430 | settlement | Subscription \#2: 100\.000000 shares issued for 10,000\.000000 tUSD\. |
+| 1504430 | settlement | Subscription \#1: 200\.000000 shares issued for 20,000\.000000 tUSD\. |
+| 1504429 | reviewer | Period 1 NAV proposal 1 approved\. NAV per share 100\.000000\. |
+| 1504428 | administrator | Period 1 NAV proposal 1: gross 0\.000000, fees and expenses 0\.000000, NAV 0\.000000, NAV per share 100\.000000\. |
+| 1504425 | administrator | Period 1 cut\-off\. |
+| 1504423 | nominee | Subscription \#3 placed: 10,000\.000000 tUSD in escrow\. |
+| 1504417 | compliance | Subscription \#2 approved\. |
+| 1504416 | compliance | Subscription \#1 approved\. |
+
+[Older](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:trail/2)
+
+== unexpected failures: 0 (steps done: 47)
+Connection to <server> closed.
+PS C:\WINDOWS\system32> C:\Windows\System32\OpenSSH\ssh.exe -i <ssh-key> root@<server> 'G=/opt/gno-onyx/v1.8.0-rc.1/gnokey; R=https://rpc.onyx.testnets.gno.land:443; P=gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund; for p in "$P:" "$P:lists" "$P:history" "$P:trail/2" "$P/nominee:trail"; do echo "== $p"; $G query vm/qrender -data "$p" -remote $R; done; echo "== tx lines"; grep -HE "TX HASH|HEIGHT|addpkg .* OK" /opt/charterbook/keys/*.log | tail -100'
+== gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:
+height: 0
+data: # Charterbook Demonstration Fund I
+
+> **Test deployment on the Onyx testnet.** Fictional fund and parties, test tokens without value. Not operated by any regulated firm. Unaudited code. Not an offer.
+
+[Factsheet](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund) · [Terms](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:terms) · [Memorandum](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:memorandum) · [Desk](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:desk) · [NAV history](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:history) · [Sanctions lists](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:lists) · [Trail](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:trail)
+
+A demonstration fund whose dealing terms are enforced by code. Investors subscribe and redeem in Test Dollar at a NAV that two parties have signed. A screening agent checks every investor against the public sanctions lists and may recommend, but never decide. Investors hold shares directly, or through the nominee, which keeps investor wallets out of the register.
+
+## Now
+
+- Dealing period: **3**, Open
+- Last approved NAV per share: **101.499989 tUSD**
+- NAV after the last settlement: 30,449.996906 tUSD
+- Shares in issue: 300.000000 (nominee: 1 sub-accounts, 100.000000 shares)
+- Cash (recorded): 14,849.996906 tUSD · in escrow: 0.000000 tUSD
+
+## Holdings
+
+| Instrument | Description | Book value (tUSD) |
+|---|---|---:|
+| NOTE-X | Note X, fictional 6\-month note | 15,600.000000 |
+| Cash | Test Dollar | 14,849.996906 |
+
+## Recent NAVs
+
+NAV is gross less the period's scheduled fees and anything still owed (expenses are paid when approved, before the NAV). Performance fees are charged after it: by cancelling the shares of the holders concerned, or in a wind-down in cash, out of each payment.
+
+| Period | Gross | Scheduled fees | NAV | NAV per share | Performance fees | Subscribed | Redeemed | Shares after |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2 | 40,600.000000 | 0.004126 | 40,599.995874 | 101.499989 | 29.999700 | 0.000000 | 10,119.999268 | 300.000000 |
+| 1 | 0.000000 | 0.000000 | 0.000000 | 100.000000 | 0.000000 | 40,000.000000 | 0.000000 | 400.000000 |
+
+[Full NAV history](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:history)
+
+## Oracles
+
+- Compliance officer: `g1rs9cd7vq5zfk7d7pmv7vtketdtu4m6sfje7a62`
+- Screening agent session: `g1gwnunxtlt4r6lwdwhjxwupd9fz2wdsj2humhw4`
+- Administrator: `g1h9xnjffeg9en4dklq4sn4ckg3ts6awdphwskll` · Independent valuation reviewer: `g1emnlnczlg3aka7wm00dwksytajf6t58xagtp6m`
+- Manager: `g1nk7qzlwjvnyj2pwhqr9vsdflnu5rld7ka050q9`
+- Nominee: [/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund/nominee](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund/nominee)
+- Direct-route compliance decisions with an agent screening on file: 3 · without: 3 (totals only)
+- Sanctions-list snapshots recorded: 6 ([lists](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:lists))
+- Auditor: `g1ey3q80zazc6crm0l9vu4uavh0c0vzd305jj8jt`
+
+## Invest directly
+
+1. Ask the compliance officer to find your wallet eligible.
+2. On [Test Dollar](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/tusd), call `Approve` for this fund's address `g1th52tuvhkfq7lgv5x2szr5d7enuxqtrf3tezkl` and the amount.
+3. [Subscribe one lot](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund$help&func=Subscribe&amount=10000000000) · [Redeem one lot](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund$help&func=RequestRedemption&lots=1) · [Redeem everything](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund$help&func=RequestRedemption&lots=0)
+
+Memorandum v11.0, SHA-256 `30a1c428cac12866948d2687ac1a73b82367218878618d6d71670c87e1ab5f1b`. Fund accounts: cash `g1c8tfhg2pmt8sm7e8q9lzjrkp8nnzg2ku3rhpdv`, escrow `g13nfrcnjqfuamw4ry8d8r7fxp4auxxdgxl8c9cq`.
+
+== gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:lists
+height: 0
+data: # Sanctions lists
+
+> **Test deployment on the Onyx testnet.** Fictional fund and parties, test tokens without value. Not operated by any regulated firm. Unaudited code. Not an offer.
+
+[Factsheet](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund) · [Terms](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:terms) · [Memorandum](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:memorandum) · [Desk](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:desk) · [NAV history](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:history) · [Sanctions lists](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:lists) · [Trail](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:trail)
+
+The screening agent records each official list file it screens against. Download the file of that date from the official source and compare its SHA-256. No investor data is published here.
+
+## Latest
+
+| List | Published | SHA-256 | Recorded at height |
+|---|---|---|---:|
+| UN Security Council Consolidated List | 2026-11-29 | `2f6c132ab5521f92bcfd56714ddac49baf836f65680a159363c61b32931c8909` | 1504386 |
+| UAE Local Terrorist List | 2026-05-12 | `83d46617a1f9cc8045fbec031a98aac568f5fd7e6f8d9670a5b53606dd87f858` | 1504387 |
+| OFAC Specially Designated Nationals List | 2026-11-23 | `6ffb23f8c0b92518f15317010ec1d41a96bda876760690e5c76da8f38221e0a9` | 1504388 |
+| OFAC Consolidated (non-SDN) List | 2026-11-04 | `49e9298019d06631a29adf6a6726009c5da3c7b2ed4a71e86ba7e7d3d9422378` | 1504390 |
+| EU Financial Sanctions Files (consolidated list) | 2026-11-27 | `f12da5aeef57e6df3c80cf1f16aede5a70641d279f53553810bdb545820e7938` | 1504392 |
+| UK Sanctions List | 2026-11-26 | `872d05a1271ea5422498c56f466f3d6b42691f6686ef000f3337737a68e58323` | 1504393 |
+
+## All snapshots, newest first (page 1 of 1)
+
+| List | Published | SHA-256 | Height |
+|---|---|---|---:|
+| UK-SL | 2026-11-26 | `872d05a1271ea5422498c56f466f3d6b42691f6686ef000f3337737a68e58323` | 1504393 |
+| EU-FSF | 2026-11-27 | `f12da5aeef57e6df3c80cf1f16aede5a70641d279f53553810bdb545820e7938` | 1504392 |
+| US-CONS | 2026-11-04 | `49e9298019d06631a29adf6a6726009c5da3c7b2ed4a71e86ba7e7d3d9422378` | 1504390 |
+| US-SDN | 2026-11-23 | `6ffb23f8c0b92518f15317010ec1d41a96bda876760690e5c76da8f38221e0a9` | 1504388 |
+| AE-LTL | 2026-05-12 | `83d46617a1f9cc8045fbec031a98aac568f5fd7e6f8d9670a5b53606dd87f858` | 1504387 |
+| UN | 2026-11-29 | `2f6c132ab5521f92bcfd56714ddac49baf836f65680a159363c61b32931c8909` | 1504386 |
+
+== gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:history
+height: 0
+data: # NAV history
+
+> **Test deployment on the Onyx testnet.** Fictional fund and parties, test tokens without value. Not operated by any regulated firm. Unaudited code. Not an offer.
+
+[Factsheet](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund) · [Terms](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:terms) · [Memorandum](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:memorandum) · [Desk](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:desk) · [NAV history](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:history) · [Sanctions lists](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:lists) · [Trail](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:trail)
+
+Newest first. Page 1 of 1.
+
+NAV is gross less the period's scheduled fees and anything still owed (expenses are paid when approved, before the NAV). Performance fees are charged after it: by cancelling the shares of the holders concerned, or in a wind-down in cash, out of each payment.
+
+| Period | Gross | Scheduled fees | NAV | NAV per share | Performance fees | Subscribed | Redeemed | Shares after |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2 | 40,600.000000 | 0.004126 | 40,599.995874 | 101.499989 | 29.999700 | 0.000000 | 10,119.999268 | 300.000000 |
+| 1 | 0.000000 | 0.000000 | 0.000000 | 100.000000 | 0.000000 | 40,000.000000 | 0.000000 | 400.000000 |
+
+== gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:trail/2
+height: 0
+data: # Trail
+
+> **Test deployment on the Onyx testnet.** Fictional fund and parties, test tokens without value. Not operated by any regulated firm. Unaudited code. Not an offer.
+
+[Factsheet](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund) · [Terms](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:terms) · [Memorandum](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:memorandum) · [Desk](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:desk) · [NAV history](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:history) · [Sanctions lists](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:lists) · [Trail](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:trail)
+
+Every decision and settlement step, newest first. Page 2 of 2.
+
+| Height | Role | Event |
+|---:|---|---|
+| 1504414 | investor | Subscription \#2 placed: 10,000\.000000 tUSD in escrow\. |
+| 1504413 | investor | Subscription \#1 placed: 20,000\.000000 tUSD in escrow\. |
+| 1504406 | compliance | A wallet was found eligible, for 365 days\. |
+| 1504405 | compliance | A wallet was restricted\. |
+| 1504404 | compliance | A wallet was found not eligible, for 365 days\. |
+| 1504402 | compliance | A wallet was found eligible, for 365 days\. |
+| 1504400 | compliance | A wallet was found eligible, for 365 days\. |
+| 1504393 | screening agent | List snapshot UK\-SL of 2026\-11\-26: 872d05a1271ea5422498c56f466f3d6b42691f6686ef000f3337737a68e58323\. |
+| 1504392 | screening agent | List snapshot EU\-FSF of 2026\-11\-27: f12da5aeef57e6df3c80cf1f16aede5a70641d279f53553810bdb545820e7938\. |
+| 1504390 | screening agent | List snapshot US\-CONS of 2026\-11\-04: 49e9298019d06631a29adf6a6726009c5da3c7b2ed4a71e86ba7e7d3d9422378\. |
+| 1504388 | screening agent | List snapshot US\-SDN of 2026\-11\-23: 6ffb23f8c0b92518f15317010ec1d41a96bda876760690e5c76da8f38221e0a9\. |
+| 1504387 | screening agent | List snapshot AE\-LTL of 2026\-05\-12: 83d46617a1f9cc8045fbec031a98aac568f5fd7e6f8d9670a5b53606dd87f858\. |
+| 1504386 | screening agent | List snapshot UN of 2026\-11\-29: 2f6c132ab5521f92bcfd56714ddac49baf836f65680a159363c61b32931c8909\. |
+| 1504384 | compliance | Screening agent session key registered: g1gwnunxtlt4r6lwdwhjxwupd9fz2wdsj2humhw4 |
+| 1504377 | deployer | Fund launched\. Memorandum v11\.0, SHA\-256 30a1c428cac12866948d2687ac1a73b82367218878618d6d71670c87e1ab5f1b\. Period 1 open\. |
+
+[Newer](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:trail/1)
+== gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund/nominee:trail
+height: 0
+data: # Charterbook nominee
+
+> **Test deployment on the Onyx testnet.** Fictional nominee, test tokens without value. Not operated by any regulated firm. Unaudited code. Not an offer.
+
+[Nominee](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund/nominee) · [Nominee trail](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund/nominee:trail) · [The fund](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund)
+
+Newest first. Page 1 of 1.
+
+| # | Event |
+|---:|---|
+| 6 | operator: Subscription \#3 placed in the fund\. |
+| 5 | compliance: Batch for period 1 attested: 028fb95efff7af820c0962838dbb8a6cf6ed709dda93d2b026be061ca7b2115a\. |
+| 4 | operator: A sub\-account was registered\. |
+| 3 | investor: Deposit received: 1 lot\(s\)\. |
+| 2 | screening agent: Batch for period 1 screened\. |
+| 1 | deployer: Nominee operator set\. |
+
+== tx lines
+grep: HASH: No such file or directory
+bash: line 1: HEIGHT: command not found
+bash: line 1: addpkg: command not found
+PS C:\WINDOWS\system32>

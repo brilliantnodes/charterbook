@@ -1,0 +1,55 @@
+# Sandbox judge test v2 on Onyx, 7 Dec 2026 (a new wallet, normal fees; the desk script plays the roles)
+
+PS <local>> C:\Windows\System32\OpenSSH\ssh.exe -i <ssh-key> root@<server> "chmod 700 <keys folder>/charterbook_sandbox_judge_test_v2.sh && <keys folder>/charterbook_sandbox_judge_test_v2.sh"
+judge wallet: g18g2a83l546pmgav72kt8e3cap9c7wagul2p9cs
+Enter password.
+OK!
+### judge: /tusd.Faucet
+OK!
+TX HASH:    BTIXyv9dpoLVt4sotYVChE7pTkgN10gamTA/D86y64Y=
+### judge: /fund.Subscribe -args 10000000000
+TX HASH:
+    0  /gnoroot/tm2/pkg/errors/errors.go:103 - VM panic: wallet is not eligible, or its eligibility has expired
+panic: wallet is not eligible, or its eligibility has expired
+(expected: refused, the wallet is not eligible yet)
+### judge: /fund.RequestEligibility
+(2 int64)
+OK!
+TX HASH:    Fb3GyrI4fPdv0UH2b8njBP/8dUnPm/Ps/rWeIYVLIiM=
+== waiting for the desk's screening and decision
+data: (true bool)
+(1799246216 int64)
+(false bool)
+### judge: /tusd.Approve -args g1z49vd82vrjwa07ykjnsa45y9ac9km4am9u964e -args 10000000000
+OK!
+TX HASH:    +vhINw7eD+RkKT0eBB27OA/mYtqN2QeWn2W1p1fmrT0=
+### judge: /fund.Subscribe -args 10000000000
+(1 int64)
+OK!
+TX HASH:    hDoXTJnmX8wsPFEdBKVeCsx0HqAFXaxyTSANgr+q+9w=
+== waiting for acceptance and settlement
+== contract notes
+Holder `g18g2a83l546pmgav72kt8e3cap9c7wagul2p9cs`. Newest first. Monthly statement: `/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook14_sandbox/fund:statement/g18g2a83l546pmgav72kt8e3cap9c7wagul2p9cs/<year>/<month>`. Annual statement: `/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook14_sandbox/fund:statement/g18g2a83l546pmgav72kt8e3cap9c7wagul2p9cs/<year>`.
+| [1](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook14_sandbox/fund:note/1) | 1 | 2026-12-07 | Subscription | 100.000000 | 10,000.000000 | 0.000000 |
+== monthly statement
+- Subscribed in the month: 10,000.000000 tUSD
+- Received in the month (paid or set aside): 0.000000 tUSD
+- Performance fees charged in the month: 0.000000 tUSD
+- Realised gain or loss in the month: 0.000000 tUSD
+- Holding so far (the month is not over): 100.000000 shares, average cost 100.000000 tUSD per share
+- Value so far (the month is not over), after the last settlement before then (100.000000 tUSD per share): 10,000.000000 tUSD
+== the trail (newest first)
+| 1691338 | settlement | Period 1 settled: 10,000\.000000 tUSD subscribed, 0\.000000 tUSD redeemed, 100\.000000 shares in issue, NAV after settlement 10,000\.000000\. |
+| 1691338 | settlement | Subscription \#1: 100\.000000 shares issued for 10,000\.000000 tUSD\. |
+| 1691334 | reviewer | Period 1 NAV proposal 1 approved\. NAV per share 100\.000000\. |
+| 1691327 | administrator | Period 1 NAV proposal 1: gross 0\.000000, fees and expenses 0\.000000, NAV 0\.000000, NAV per share 100\.000000\. |
+| 1691323 | administrator | Period 1 cut\-off\. |
+| 1691319 | compliance | Subscription \#1 approved\. |
+| 1691315 | screening agent | The screening agent screened subscription \#1 and posted its recommendation \(commitment 59f51c07514e…\)\. |
+| 1691293 | investor | Subscription \#1 placed: 10,000\.000000 tUSD in escrow\. |
+| 1691280 | compliance | A wallet was found eligible, for 30 days, after the agent's screening\. |
+| 1691276 | screening agent | The screening agent screened a wallet and posted its recommendation \(commitment 140f9b8ce781…\)\. |
+| 1691242 | investor | A wallet asked to be screened \(request \#2\)\. |
+| 1690839 | compliance | A wallet was found eligible, for 30 days, after the agent's screening\. |
+judge wallet g18g2a83l546pmgav72kt8e3cap9c7wagul2p9cs · log <keys folder>/sandbox_judge_test_v2_20261207_143345.log
+PS <local>>

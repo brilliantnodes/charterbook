@@ -1,0 +1,18 @@
+Copyright (c) 2026 Brilliant Nodes.
+
+This repository is under two licences.
+
+1. Code deployed on gno.land: src_v15/ and the earlier versions in history/ (the fundmath, tusd, fund and
+   fund/nominee packages, the code published on chain). This code is licensed under the GNO Network
+   General Public License (GNO GPL), as the gno.land Contributor License Agreement requires for code
+   deployed on the network. See src_v15/LICENSE and https://gno.land/license.
+   Ownership is not transferred.
+
+2. Everything else: the screening agent (agent_v5/), the deploy and demo scripts (onyx/), the tools,
+   the documentation, the notes and evidence, the demo video and every other material in this
+   repository. All rights reserved. No licence is granted to use, copy, modify, merge, publish,
+   distribute, sublicense, sell, deploy or create derivative works from any part of it without the
+   prior written permission of Brilliant Nodes. Judges and organisers of the Gnome Tavern hackathon
+   may view and run it for the sole purpose of evaluating the entry.
+
+THE MATERIAL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.

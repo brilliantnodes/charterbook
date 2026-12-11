@@ -1,0 +1,811 @@
+PS C:\WINDOWS\system32> C:\Windows\System32\OpenSSH\ssh.exe -t -i <ssh-key> root@<server> "chmod 700 /opt/charterbook/keys/charterbook_live_deploy_v7.sh /opt/charterbook/keys/charterbook_live_demo_v6.sh && /opt/charterbook/keys/charterbook_live_deploy_v7.sh"
+gnokey checksum OK
+key cb-mgr exists, reused
+key cb-admin exists, reused
+key cb-rev exists, reused
+key cb-off exists, reused
+key cb-aud exists, reused
+key cb-bank exists, reused
+key cb-cpty exists, reused
+key cb-op exists, reused
+key cb-inv1 exists, reused
+key cb-inv2 exists, reused
+key cb-inv3 exists, reused
+key cb-inv4 exists, reused
+key cb-agent-live exists, reused
+cb-deployer g1thug63es793ckaw63l2704qzp3a92y58kekda0
+cb-mgr g1nk7qzlwjvnyj2pwhqr9vsdflnu5rld7ka050q9
+cb-admin g1h9xnjffeg9en4dklq4sn4ckg3ts6awdphwskll
+cb-rev g1emnlnczlg3aka7wm00dwksytajf6t58xagtp6m
+cb-off g1rs9cd7vq5zfk7d7pmv7vtketdtu4m6sfje7a62
+cb-aud g1ey3q80zazc6crm0l9vu4uavh0c0vzd305jj8jt
+cb-bank g15eptyz8hkwue3cljw2vlt6f647qt4qzm760zul
+cb-cpty g1e9tu07cuda80tvlueqm2wnaesqnyp7u4p5r7d4
+cb-op g1j929j5lwsmwwt4etnynmny0fl6k5gnpk76ue8v
+cb-inv1 g1pw2ruhkd7vemkgljpee3scl5lgh2r2xme9wsrd
+cb-inv2 g16hn5rp5u4reurjpytce37vtx0d7qdgkryzxh8q
+cb-inv3 g1uz9fr3dtkc9hdehrwk4jzh5vxrdxju2p0gsqet
+cb-inv4 g12ee3d2lwz8h5fpt63gatj680a3jrtp57f6ujsl
+cb-agent-live g1gwnunxtlt4r6lwdwhjxwupd9fz2wdsj2humhw4
+== unpack Charterbook v12 sources
+/opt/charterbook/keys/live_src_20261203_203722/bundle.tgz: OK
+tar: fundmath/fundmath.gno: time stamp 2026-12-04 01:00:00 is 12150.339007159 s in the future
+tar: fundmath/gnomod.toml: time stamp 2026-12-04 01:00:00 is 12150.33596584 s in the future
+tar: fundmath: time stamp 2026-12-04 01:00:00 is 12150.335433435 s in the future
+tar: tusd/gnomod.toml: time stamp 2026-12-04 01:00:00 is 12150.334974721 s in the future
+tar: tusd/tusd.gno: time stamp 2026-12-04 01:00:00 is 12150.333397928 s in the future
+tar: tusd: time stamp 2026-12-04 01:00:00 is 12150.333338869 s in the future
+tar: fund/api.gno: time stamp 2026-12-04 01:00:00 is 12150.333199752 s in the future
+tar: fund/audit.gno: time stamp 2026-12-04 01:00:00 is 12150.333146754 s in the future
+tar: fund/board.gno: time stamp 2026-12-04 01:00:00 is 12150.333086753 s in the future
+tar: fund/compliance.gno: time stamp 2026-12-04 01:00:00 is 12150.333036068 s in the future
+tar: fund/dealing.gno: time stamp 2026-12-04 01:00:00 is 12150.332954175 s in the future
+tar: fund/gnomod.toml: time stamp 2026-12-04 01:00:00 is 12150.332897771 s in the future
+tar: fund/lists.gno: time stamp 2026-12-04 01:00:00 is 12150.332850932 s in the future
+tar: fund/nav.gno: time stamp 2026-12-04 01:00:00 is 12150.332767938 s in the future
+tar: fund/notes.gno: time stamp 2026-12-04 01:00:00 is 12150.332069335 s in the future
+tar: fund/outflow.gno: time stamp 2026-12-04 01:00:00 is 12150.331954494 s in the future
+tar: fund/render.gno: time stamp 2026-12-04 01:00:00 is 12150.331859092 s in the future
+tar: fund/settle.gno: time stamp 2026-12-04 01:00:00 is 12150.331212206 s in the future
+tar: fund/setup.gno: time stamp 2026-12-04 01:00:00 is 12150.331105697 s in the future
+tar: fund/state.gno: time stamp 2026-12-04 01:00:00 is 12150.331023885 s in the future
+tar: fund/stray.gno: time stamp 2026-12-04 01:00:00 is 12150.330931977 s in the future
+tar: fund/terms.gno: time stamp 2026-12-04 01:00:00 is 12150.330849334 s in the future
+tar: fund: time stamp 2026-12-04 01:00:00 is 12150.330826671 s in the future
+tar: nominee/gnomod.toml: time stamp 2026-12-04 01:00:00 is 12150.33027671 s in the future
+tar: nominee/nominee.gno: time stamp 2026-12-04 01:00:00 is 12150.330176871 s in the future
+tar: nominee: time stamp 2026-12-04 01:00:00 is 12150.330118333 s in the future
+== what is on chain at the four paths (nothing is deployed until all four are checked)
+gno.land/p/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fundmath: absent
+gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/tusd: absent
+gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund: absent
+gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund/nominee: absent
+packages still to deploy: 4
+== cb-deployer balance
+cb-deployer has 229609500 ugnot, needs 88485200 ugnot
+== gas money for the keys (from cb-deployer)
+Enter password.
+OK!
+cb-mgr: 5000000 ugnot
+Enter password.
+OK!
+cb-admin: 6000000 ugnot
+Enter password.
+OK!
+cb-rev: 5000000 ugnot
+Enter password.
+OK!
+cb-off: 15000000 ugnot
+cb-aud: 5000000 ugnot
+cb-bank: 5000000 ugnot
+Enter password.
+OK!
+cb-cpty: 10000000 ugnot
+Enter password.
+OK!
+cb-op: 8000000 ugnot
+Enter password.
+OK!
+cb-inv1: 5000000 ugnot
+Enter password.
+OK!
+cb-inv2: 5000000 ugnot
+cb-inv3: 3000000 ugnot
+Enter password.
+OK!
+cb-inv4: 5000000 ugnot
+
+== addpkg gno.land/p/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fundmath
+OK!
+GAS USED:   17530898
+addpkg fundmath OK
+  check 1: absent (the node may not have the new block yet; trying again)
+  check 2: absent (the node may not have the new block yet; trying again)
+gno.land/p/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fundmath: on chain, byte for byte this code
+
+== addpkg gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/tusd
+OK!
+GAS USED:   9239013
+addpkg tusd OK
+  check 1: absent (the node may not have the new block yet; trying again)
+  check 2: absent (the node may not have the new block yet; trying again)
+  check 3: absent (the node may not have the new block yet; trying again)
+gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/tusd: on chain, byte for byte this code
+
+== addpkg gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund
+OK!
+GAS USED:   231634184
+addpkg fund OK
+  check 1: absent (the node may not have the new block yet; trying again)
+  check 2: absent (the node may not have the new block yet; trying again)
+gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund: on chain, byte for byte this code
+
+== addpkg gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund/nominee
+OK!
+GAS USED:   20844767
+addpkg nominee OK
+  check 1: absent (the node may not have the new block yet; trying again)
+  check 2: absent (the node may not have the new block yet; trying again)
+  check 3: absent (the node may not have the new block yet; trying again)
+gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund/nominee: on chain, byte for byte this code
+fund file for the demo: /opt/charterbook/keys/live_fund_v12.env (18 files)
+
+== deployed and checked file by file. Approval (GPAS) at https://gpas.onyx.testnets.gno.land/ for:
+   gno.land/p/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fundmath, gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/tusd, gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund, gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund/nominee
+cb-deployer left: 159951300 ugnot
+Connection to <server> closed.
+PS C:\WINDOWS\system32> C:\Windows\System32\OpenSSH\ssh.exe -t -i <ssh-key> root@<server> "/opt/charterbook/keys/charterbook_live_demo_v6.sh"
+code at gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12 checked: 18 files, the deployed bundle a5e9c36eb9c5
+fund gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund (g14yzdyl889zqpkh7r4f7ywkpk0g0kvxlwaeg39a); nominee g19xjmm390fkq4cngdz5m43tjeh9qs97wndjg4s2
+
+======== 0. the screening agent (no chain effect)
+/opt/charterbook/agent/agent_v5_20261203_204809/bundle.tgz: OK
+Ran 107 tests in 32.514s
+OK
+inv-clean    screened  commitment 1d86caf9495f9fcba3c61c20c42be1aa1a367133c422ad28c4bf03c6169bc88b
+inv-near     screened  commitment 93cbf0558d50129eac5dd48f3c93d60a9cd7154a692af701c1f20b0fcbfbac5f
+inv-listed   screened  commitment 6340436b1c5cb7c6111c15df9811e9e64d23430998549aa6e63411ef6a8d650b
+sub-clean    screened  commitment a95e5f09c0025869199b725c598e683f450bb32eee339515f7731f00e8ab7027
+batch for period 1: 1 sub-account(s)  commitment f1d47803a9155fd457104053e037c90769ccfe6648650240fa7c25fa2e472366
+screened 4: 2 eligible, 1 not eligible: restrict, 1 refer to the officer (outcomes in the memos, mode 600)
+
+======== A. set-up and launch
+
+[step A.1]
+
+### cb-deployer  /fund.Configure g1nk7qzlwjvnyj2pwhqr9vsdflnu5rld7ka050q9 g1h9xnjffeg9en4dklq4sn4ckg3ts6awdphwskll g1emnlnczlg3aka7wm00dwksytajf6t58xagtp6m g1rs9cd7vq5zfk7d7pmv7vtketdtu4m6sfje7a62 g1ey3q80zazc6crm0l9vu4uavh0c0vzd305jj8jt
+OK!
+GAS USED:   12054331
+STORAGE DELTA:  350 bytes
+TOTAL TX COST:  135000ugnot
+
+[step A.2]
+
+### cb-deployer  /fund.AddInstrument NOTE-X Note X, fictional 6-month note g1e9tu07cuda80tvlueqm2wnaesqnyp7u4p5r7d4
+OK!
+GAS USED:   8500178
+STORAGE DELTA:  2527 bytes
+TOTAL TX COST:  352700ugnot
+
+[step A.3]
+
+### cb-deployer  /fund.AddProvider ADMIN g1h9xnjffeg9en4dklq4sn4ckg3ts6awdphwskll
+OK!
+GAS USED:   8112540
+STORAGE DELTA:  1476 bytes
+TOTAL TX COST:  247600ugnot
+
+[step A.4]
+
+### cb-deployer  /fund.AddProvider BANK g15eptyz8hkwue3cljw2vlt6f647qt4qzm760zul
+OK!
+GAS USED:   8444550
+STORAGE DELTA:  2115 bytes
+TOTAL TX COST:  311500ugnot
+
+[step A.5]
+
+### cb-deployer  /fund.AddProvider AUDIT g1ey3q80zazc6crm0l9vu4uavh0c0vzd305jj8jt
+OK!
+GAS USED:   8983940
+STORAGE DELTA:  2118 bytes
+TOTAL TX COST:  311800ugnot
+
+[step A.6]
+
+### cb-deployer  /fund.RegisterNominee gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund/nominee
+OK!
+GAS USED:   6881448
+STORAGE DELTA:  185 bytes
+TOTAL TX COST:  118500ugnot
+
+[step A.7]
+
+### cb-deployer  /fund.Launch
+GAS USED:   13755274
+--= Error =--
+Data: errors.FmtError{format:"the nominee realm has not confirmed itself", args:[]interface {}(nil)}
+panic: the nominee realm has not confirmed itself
+--= /Error =--
+(refused, as expected: the nominee realm has not confirmed itself)
+
+[step A.8]
+
+### cb-deployer  /fund/nominee.ConfirmWithFund
+OK!
+GAS USED:   6985433
+
+[step A.9]
+
+### cb-deployer  /fund.Launch
+OK!
+GAS USED:   27675223
+STORAGE DELTA:  2183 bytes
+TOTAL TX COST:  318300ugnot
+
+[step A.10]
+
+### cb-deployer  /fund/nominee.SetOperator g1emnlnczlg3aka7wm00dwksytajf6t58xagtp6m
+GAS USED:   5480687
+--= Error =--
+Data: errors.FmtError{format:"the operator cannot hold a fund role", args:[]interface {}(nil)}
+panic: the operator cannot hold a fund role
+--= /Error =--
+(refused, as expected: the operator cannot hold a fund role)
+
+[step A.11]
+
+### cb-deployer  /fund/nominee.SetOperator g1j929j5lwsmwwt4etnynmny0fl6k5gnpk76ue8v
+OK!
+GAS USED:   10754898
+STORAGE DELTA:  1143 bytes
+TOTAL TX COST:  214300ugnot
+
+======== B. the screening agent's session key (created and registered by the officer)
+
+[step B.1]
+the agent's key has a session for another path, or one about to expire: revoked first
+OK!
+GAS USED:   1372030
+
+[step B.2]
+
+### cb-off  /fund.RegisterAgentSession g1gwnunxtlt4r6lwdwhjxwupd9fz2wdsj2humhw4 1800219194
+OK!
+GAS USED:   10198363
+STORAGE DELTA:  3163 bytes
+TOTAL TX COST:  416300ugnot
+
+======== C. the agent posts list fingerprints and commitments (recommendations only)
+
+[step C.1]
+CALL gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund PostListSnapshot UN 2026-12-03 bb0be797ce9db1d1b3be1b257b84936ce64c1d99b50834ada1e209506cfe5556
+   OK!
+   GAS USED:   13661669
+   STORAGE DELTA:  6501 bytes
+   TOTAL TX COST:  710100ugnot
+CALL gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund PostListSnapshot AE-LTL 2026-05-12 83d46617a1f9cc8045fbec031a98aac568f5fd7e6f8d9670a5b53606dd87f858
+   OK!
+   GAS USED:   14787482
+   STORAGE DELTA:  8433 bytes
+   TOTAL TX COST:  903300ugnot
+CALL gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund PostListSnapshot US-SDN 2026-12-02 9f16afc9ae4af5bd81f984ceccc81774dbd3218def62bcd553dfd1e3aea87274
+   OK!
+   GAS USED:   15747850
+   STORAGE DELTA:  8443 bytes
+   TOTAL TX COST:  904300ugnot
+CALL gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund PostListSnapshot US-CONS 2026-11-04 f1dfd17b558e88b21ea3fc66d9b469973baf0e48d24352897e70f0847dbe22ac
+   OK!
+   GAS USED:   17628803
+   STORAGE DELTA:  8441 bytes
+   TOTAL TX COST:  904100ugnot
+CALL gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund PostListSnapshot EU-FSF 2026-11-27 f12da5aeef57e6df3c80cf1f16aede5a70641d279f53553810bdb545820e7938
+   OK!
+   GAS USED:   17487330
+   STORAGE DELTA:  8449 bytes
+   TOTAL TX COST:  904900ugnot
+CALL gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund PostListSnapshot UK-SL 2026-12-02 af8acf7d5babcc80b02c86bc699d09817b45e6c78ef025c22ec005ab8c4321a4
+   OK!
+   GAS USED:   18813710
+   STORAGE DELTA:  8439 bytes
+   TOTAL TX COST:  903900ugnot
+CALL gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund RecommendWallet g1pw2ruhkd7vemkgljpee3scl5lgh2r2xme9wsrd 1d86caf9495f9fcba3c61c20c42be1aa1a367133c422ad28c4bf03c6169bc88b
+   OK!
+   GAS USED:   9453584
+   STORAGE DELTA:  2086 bytes
+   TOTAL TX COST:  268600ugnot
+CALL gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund RecommendWallet g16hn5rp5u4reurjpytce37vtx0d7qdgkryzxh8q 93cbf0558d50129eac5dd48f3c93d60a9cd7154a692af701c1f20b0fcbfbac5f
+   OK!
+   GAS USED:   9704275
+   STORAGE DELTA:  3082 bytes
+   TOTAL TX COST:  368200ugnot
+CALL gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund RecommendWallet g1uz9fr3dtkc9hdehrwk4jzh5vxrdxju2p0gsqet 6340436b1c5cb7c6111c15df9811e9e64d23430998549aa6e63411ef6a8d650b
+   OK!
+   GAS USED:   10228159
+   STORAGE DELTA:  3082 bytes
+   TOTAL TX COST:  368200ugnot
+CALL gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund/nominee RecommendBatch 1 f1d47803a9155fd457104053e037c90769ccfe6648650240fa7c25fa2e472366
+   OK!
+   GAS USED:   11035854
+   STORAGE DELTA:  3065 bytes
+   TOTAL TX COST:  366500ugnot
+failures: 0
+
+[step C.2]
+(refused, as expected: master key required: session keys are refused)
+
+======== D. the compliance officer decides, with her own key
+
+[step D.1]
+
+### cb-off  /fund.DecideWallet g1pw2ruhkd7vemkgljpee3scl5lgh2r2xme9wsrd true 365 add67f84aa90d3be18f1f71611155406cf9b9dd356864f3ff1111c6cb4eb1ccc
+OK!
+GAS USED:   15642529
+STORAGE DELTA:  3166 bytes
+TOTAL TX COST:  416600ugnot
+
+[step D.2]
+
+### cb-off  /fund.DecideWallet g16hn5rp5u4reurjpytce37vtx0d7qdgkryzxh8q true 365 2ee6d78463f9036f5e60f8e9d737801cb5d74f802be6c5459b39d11992df6ef2
+OK!
+GAS USED:   16113189
+STORAGE DELTA:  3154 bytes
+TOTAL TX COST:  415400ugnot
+
+[step D.3]
+
+### cb-off  /fund.DecideWallet g1uz9fr3dtkc9hdehrwk4jzh5vxrdxju2p0gsqet false 365 fb12c099c833f8eabf81c526fdf1a472ffcbc853e0f358aaac1430aff247dd1a
+OK!
+GAS USED:   16388767
+STORAGE DELTA:  3194 bytes
+TOTAL TX COST:  419400ugnot
+
+[step D.4]
+
+### cb-off  /fund.Restrict g1uz9fr3dtkc9hdehrwk4jzh5vxrdxju2p0gsqet 9cab085281b835330c90e9360e7a560632857a91b543a4ea2c80b32ac73c12f4
+OK!
+GAS USED:   13947837
+STORAGE DELTA:  3036 bytes
+TOTAL TX COST:  403600ugnot
+
+[step D.5]
+
+### cb-off  /fund.DecideWallet g19xjmm390fkq4cngdz5m43tjeh9qs97wndjg4s2 true 365 65396f9ca4798fa766a765fa7719c9dbbf3db5b864c2cdfbeec14064499031d7
+OK!
+GAS USED:   16454380
+STORAGE DELTA:  6212 bytes
+TOTAL TX COST:  721200ugnot
+
+======== E. period 1: subscriptions
+
+[step E.1]
+
+### cb-inv1  /tusd.Faucet
+OK!
+GAS USED:   6653043
+STORAGE DELTA:  2086 bytes
+TOTAL TX COST:  308600ugnot
+
+[step E.2]
+
+### cb-inv2  /tusd.Faucet
+OK!
+GAS USED:   7137113
+STORAGE DELTA:  4068 bytes
+TOTAL TX COST:  506800ugnot
+
+[step E.3]
+
+### cb-inv4  /tusd.Faucet
+OK!
+GAS USED:   8133650
+STORAGE DELTA:  4068 bytes
+TOTAL TX COST:  506800ugnot
+
+[step E.4]
+
+### cb-inv1  /tusd.Approve g14yzdyl889zqpkh7r4f7ywkpk0g0kvxlwaeg39a 20000000000
+OK!
+GAS USED:   5664906
+STORAGE DELTA:  1075 bytes
+TOTAL TX COST:  207500ugnot
+
+[step E.5]
+
+### cb-inv2  /tusd.Approve g14yzdyl889zqpkh7r4f7ywkpk0g0kvxlwaeg39a 10000000000
+OK!
+GAS USED:   5905850
+STORAGE DELTA:  2118 bytes
+TOTAL TX COST:  311800ugnot
+
+[step E.6]
+
+### cb-inv1  /fund.Subscribe 20000000000
+(1 int64)
+OK!
+GAS USED:   24844163
+STORAGE DELTA:  9087 bytes
+TOTAL TX COST:  1008700ugnot
+
+[step E.7]
+
+### cb-inv2  /fund.Subscribe 10000000000
+(2 int64)
+OK!
+GAS USED:   25995201
+STORAGE DELTA:  11016 bytes
+TOTAL TX COST:  1201600ugnot
+
+[step E.8]
+
+### cb-inv3  /fund.Subscribe 10000000000
+GAS USED:   10137181
+--= Error =--
+Data: errors.FmtError{format:"wallet is not eligible, or its eligibility has expired", args:[]interface {}(nil)}
+panic: wallet is not eligible, or its eligibility has expired
+--= /Error =--
+(refused, as expected: wallet is not eligible)
+
+[step E.9]
+
+### cb-off  /fund.DecideSubscription 1 true bb92248989e59771dc957aa39b7a221f02eb1af81c04d8782d9e543cba5b5bba
+OK!
+GAS USED:   16678321
+STORAGE DELTA:  3073 bytes
+TOTAL TX COST:  407300ugnot
+
+[step E.10]
+
+### cb-off  /fund.DecideSubscription 2 true 09a3ff7930a3320b7c8f2dc225f414c917c21f2b5d9d0c465b79a2ca65e44ddc
+OK!
+GAS USED:   16626980
+STORAGE DELTA:  3061 bytes
+TOTAL TX COST:  406100ugnot
+--- the nominee: a deposit, a pseudonymous sub-account, the officer's batch attestation, the order
+
+[step E.11]
+
+### cb-inv4  /tusd.Approve g19xjmm390fkq4cngdz5m43tjeh9qs97wndjg4s2 10000000000
+OK!
+GAS USED:   5665006
+STORAGE DELTA:  1070 bytes
+TOTAL TX COST:  207000ugnot
+
+[step E.12]
+
+### cb-inv4  /fund/nominee.Deposit 1
+OK!
+GAS USED:   14805444
+STORAGE DELTA:  3012 bytes
+TOTAL TX COST:  401200ugnot
+
+[step E.13]
+
+### cb-op  /fund/nominee.RegisterSubAccount d992940011883f7cfa9415c314b581a8db05c34849056c4c9f09b69734de464c
+OK!
+GAS USED:   15933259
+STORAGE DELTA:  3092 bytes
+TOTAL TX COST:  409200ugnot
+
+[step E.14]
+
+### cb-off  /fund/nominee.AttestBatch 1 0b96ab5db416b9150886fabfce4a4fbdd3f3d0aea6fd466eb7ad0b9235cac239
+OK!
+GAS USED:   12674781
+STORAGE DELTA:  5450 bytes
+TOTAL TX COST:  645000ugnot
+
+[step E.15]
+
+### cb-op  /fund/nominee.PlaceSubscription d992940011883f7cfa9415c314b581a8db05c34849056c4c9f09b69734de464c 10000000000
+(3 int64)
+OK!
+GAS USED:   36733728
+STORAGE DELTA:  12116 bytes
+TOTAL TX COST:  1311600ugnot
+
+[step E.16]
+
+### cb-admin  /fund.CutOff
+OK!
+GAS USED:   13246314
+STORAGE DELTA:  3075 bytes
+TOTAL TX COST:  407500ugnot
+
+[step E.17]
+
+### cb-admin  /fund.ProposeNAV NOTE-X=0 73452c94d2cce101a9e9ec6232c0368b41d3552a91c441fe8e2605956be1eae8
+(1 int64)
+OK!
+GAS USED:   16498552
+STORAGE DELTA:  4028 bytes
+TOTAL TX COST:  502800ugnot
+
+[step E.18]
+
+### cb-rev  /fund.ApproveNAV 1 false
+OK!
+GAS USED:   15178038
+STORAGE DELTA:  3105 bytes
+TOTAL TX COST:  410500ugnot
+
+[step E.19]
+
+### cb-cpty  /fund.Settle 10
+("more to settle: call Settle again" string)
+OK!
+GAS USED:   40413144
+STORAGE DELTA:  10520 bytes
+TOTAL TX COST:  1852000ugnot
+
+### cb-cpty  /fund.Settle 10
+("period settled" string)
+OK!
+GAS USED:   19373743
+STORAGE DELTA:  4168 bytes
+TOTAL TX COST:  1216800ugnot
+
+== page gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:notes/g1pw2ruhkd7vemkgljpee3scl5lgh2r2xme9wsrd
+# Contract notes
+
+> **Test deployment on the Onyx testnet.** Fictional fund and parties, test tokens without value. Not operated by any regulated firm. Unaudited code. Not an offer.
+
+[Factsheet](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund) · [Terms](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:terms) · [Memorandum](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:memorandum) · [Desk](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:desk) · [NAV history](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:history) · [Sanctions lists](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:lists) · [Trail](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:trail)
+
+> For information. Tax treatment depends on your country; confirm with your tax adviser. Test deployment: fictional fund, test tokens without value.
+
+Holder `g1pw2ruhkd7vemkgljpee3scl5lgh2r2xme9wsrd`. Newest first. Annual statement: `/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:statement/g1pw2ruhkd7vemkgljpee3scl5lgh2r2xme9wsrd/<year>`.
+
+| Note | Period | Date | Kind | Shares | Net tUSD | Gain or loss |
+|---:|---:|---|---|---:|---:|---:|
+| [1](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:note/1) | 1 | 2026-12-03 | Subscription | 200.000000 | 20,000.000000 | 0.000000 |
+
+
+======== F. period 2: an investment with two keys, a redemption
+
+[step F.1]
+
+### cb-mgr  /fund.ProposeOutflow NOTE-X 15000000000
+(1 int64)
+OK!
+GAS USED:   15280390
+STORAGE DELTA:  5162 bytes
+TOTAL TX COST:  616200ugnot
+
+[step F.2]
+
+### cb-mgr  /fund.ApproveOutflow 1
+GAS USED:   4277022
+--= Error =--
+Data: errors.FmtError{format:"valuation reviewer only", args:[]interface {}(nil)}
+panic: valuation reviewer only
+--= /Error =--
+(refused, as expected: valuation reviewer only)
+
+[step F.3]
+
+### cb-rev  /fund.ApproveOutflow 1
+OK!
+GAS USED:   21945189
+STORAGE DELTA:  5141 bytes
+TOTAL TX COST:  614100ugnot
+
+[step F.4]
+
+### cb-inv2  /fund.RequestRedemption 1
+(1 int64)
+OK!
+GAS USED:   16013490
+STORAGE DELTA:  6607 bytes
+TOTAL TX COST:  760700ugnot
+
+[step F.5]
+
+### cb-admin  /fund.CutOff
+OK!
+GAS USED:   13247909
+STORAGE DELTA:  3102 bytes
+TOTAL TX COST:  410200ugnot
+
+[step F.6]
+
+### cb-admin  /fund.ProposeNAV NOTE-X=15600000000 fe33594e872b5fb13abaef5988d91d8e3781423704d361eab6f4a40bd26bbfda
+(1 int64)
+OK!
+GAS USED:   17973028
+STORAGE DELTA:  4061 bytes
+TOTAL TX COST:  506100ugnot
+
+[step F.7]
+
+### cb-rev  /fund.ApproveNAV 1 false
+OK!
+GAS USED:   15184441
+STORAGE DELTA:  3087 bytes
+TOTAL TX COST:  408700ugnot
+
+[step F.8]
+
+### cb-cpty  /fund.Settle 10
+("period settled" string)
+OK!
+GAS USED:   47646147
+STORAGE DELTA:  21747 bytes
+TOTAL TX COST:  2974700ugnot
+
+======== G. pages
+
+== page gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:
+# Charterbook Demonstration Fund I
+
+> **Test deployment on the Onyx testnet.** Fictional fund and parties, test tokens without value. Not operated by any regulated firm. Unaudited code. Not an offer.
+
+[Factsheet](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund) · [Terms](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:terms) · [Memorandum](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:memorandum) · [Desk](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:desk) · [NAV history](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:history) · [Sanctions lists](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:lists) · [Trail](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:trail)
+
+A demonstration fund whose dealing terms are enforced by code. Investors subscribe and redeem in Test Dollar at a NAV that two parties have signed. A screening agent checks every investor against the public sanctions lists and may recommend, but never decide. Investors hold shares directly, or through the nominee, which keeps investor wallets out of the register.
+
+## Now
+
+- Dealing period: **3**, Open
+- Last approved NAV per share: **101.499993 tUSD**
+- NAV after the last settlement: 30,449.997983 tUSD
+- Shares in issue: 300.000000 (nominee: 1 sub-accounts, 100.000000 shares)
+- Cash (recorded): 14,849.997983 tUSD · in escrow: 0.000000 tUSD
+
+## Holdings
+
+| Instrument | Description | Book value (tUSD) |
+|---|---|---:|
+| NOTE-X | Note X, fictional 6\-month note | 15,600.000000 |
+| Cash | Test Dollar | 14,849.997983 |
+
+## Recent NAVs
+
+NAV is gross less the period's scheduled fees and anything still owed (expenses are paid when approved, before the NAV). Performance fees are charged after it: by cancelling the shares of the holders concerned, or in a wind-down in cash, out of each payment.
+
+| Period | Gross | Scheduled fees | NAV | NAV per share | Performance fees | Subscribed | Redeemed | Shares after |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2 | 40,600.000000 | 0.002690 | 40,599.997310 | 101.499993 | 29.999800 | 0.000000 | 10,119.999527 | 300.000000 |
+| 1 | 0.000000 | 0.000000 | 0.000000 | 100.000000 | 0.000000 | 40,000.000000 | 0.000000 | 400.000000 |
+
+[Full NAV history](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:history)
+
+## Oracles
+
+- Compliance officer: `g1rs9cd7vq5zfk7d7pmv7vtketdtu4m6sfje7a62`
+- Screening agent session: `g1gwnunxtlt4r6lwdwhjxwupd9fz2wdsj2humhw4`
+- Administrator: `g1h9xnjffeg9en4dklq4sn4ckg3ts6awdphwskll` · Independent valuation reviewer: `g1emnlnczlg3aka7wm00dwksytajf6t58xagtp6m`
+- Manager: `g1nk7qzlwjvnyj2pwhqr9vsdflnu5rld7ka050q9`
+- Nominee: [/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund/nominee](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund/nominee)
+- Direct-route compliance decisions with an agent screening on file: 3 · without: 3 (totals only)
+- Sanctions-list snapshots recorded: 6 ([lists](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:lists))
+- Auditor: `g1ey3q80zazc6crm0l9vu4uavh0c0vzd305jj8jt`
+
+## Invest directly
+
+1. Ask the compliance officer to find your wallet eligible.
+
+== page gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:notes/g16hn5rp5u4reurjpytce37vtx0d7qdgkryzxh8q
+# Contract notes
+
+> **Test deployment on the Onyx testnet.** Fictional fund and parties, test tokens without value. Not operated by any regulated firm. Unaudited code. Not an offer.
+
+[Factsheet](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund) · [Terms](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:terms) · [Memorandum](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:memorandum) · [Desk](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:desk) · [NAV history](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:history) · [Sanctions lists](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:lists) · [Trail](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:trail)
+
+> For information. Tax treatment depends on your country; confirm with your tax adviser. Test deployment: fictional fund, test tokens without value.
+
+Holder `g16hn5rp5u4reurjpytce37vtx0d7qdgkryzxh8q`. Newest first. Annual statement: `/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:statement/g16hn5rp5u4reurjpytce37vtx0d7qdgkryzxh8q/<year>`.
+
+| Note | Period | Date | Kind | Shares | Net tUSD | Gain or loss |
+|---:|---:|---|---|---:|---:|---:|
+| [4](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:note/4) | 2 | 2026-12-03 | Redemption | 100.000000 | 10,119.999527 | 119.999527 |
+| [2](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:note/2) | 1 | 2026-12-03 | Subscription | 100.000000 | 10,000.000000 | 0.000000 |
+
+== page gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:statement/g16hn5rp5u4reurjpytce37vtx0d7qdgkryzxh8q/2026
+# Annual statement 2026
+
+> **Test deployment on the Onyx testnet.** Fictional fund and parties, test tokens without value. Not operated by any regulated firm. Unaudited code. Not an offer.
+
+[Factsheet](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund) · [Terms](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:terms) · [Memorandum](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:memorandum) · [Desk](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:desk) · [NAV history](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:history) · [Sanctions lists](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:lists) · [Trail](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:trail)
+
+> For information. Tax treatment depends on your country; confirm with your tax adviser. Test deployment: fictional fund, test tokens without value.
+
+Fund: Charterbook Demonstration Fund I. Holder `g16hn5rp5u4reurjpytce37vtx0d7qdgkryzxh8q`. Average cost method.
+
+| Note | Date | Kind | Shares | Net tUSD | Performance fee | Gain or loss |
+|---:|---|---|---:|---:|---:|---:|
+| 2 | 2026-12-03 | Subscription | 100.000000 | 10,000.000000 | 0.000000 | 0.000000 |
+| 4 | 2026-12-03 | Redemption | 100.000000 | 10,119.999527 | 29.999800 | 119.999527 |
+
+- Subscribed in the year: 10,000.000000 tUSD
+- Received in the year (paid or set aside): 10,119.999527 tUSD
+- Performance fees charged in the year: 29.999800 tUSD
+- Realised gain or loss in the year: 119.999527 tUSD
+- Holding at the year end: 0.000000 shares, average cost 0.000000 tUSD per share
+
+
+== page gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:notes/sub/d992940011883f7cfa9415c314b581a8db05c34849056c4c9f09b69734de464c
+# Contract notes
+
+> **Test deployment on the Onyx testnet.** Fictional fund and parties, test tokens without value. Not operated by any regulated firm. Unaudited code. Not an offer.
+
+[Factsheet](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund) · [Terms](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:terms) · [Memorandum](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:memorandum) · [Desk](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:desk) · [NAV history](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:history) · [Sanctions lists](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:lists) · [Trail](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:trail)
+
+> For information. Tax treatment depends on your country; confirm with your tax adviser. Test deployment: fictional fund, test tokens without value.
+
+Holder `g102chckc7jkmnhawncrv6cx0rv3zywr7077r9kd`. Newest first. Annual statement: `/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:statement/g102chckc7jkmnhawncrv6cx0rv3zywr7077r9kd/<year>`.
+
+| Note | Period | Date | Kind | Shares | Net tUSD | Gain or loss |
+|---:|---:|---|---|---:|---:|---:|
+| [3](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:note/3) | 1 | 2026-12-03 | Subscription | 100.000000 | 10,000.000000 | 0.000000 |
+
+
+== page gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:lists
+# Sanctions lists
+
+> **Test deployment on the Onyx testnet.** Fictional fund and parties, test tokens without value. Not operated by any regulated firm. Unaudited code. Not an offer.
+
+[Factsheet](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund) · [Terms](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:terms) · [Memorandum](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:memorandum) · [Desk](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:desk) · [NAV history](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:history) · [Sanctions lists](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:lists) · [Trail](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:trail)
+
+The screening agent records each official list file it screens against. Download the file of that date from the official source and compare its SHA-256. No investor data is published here.
+
+## Latest
+
+| List | Published | SHA-256 | Recorded at height |
+|---|---|---|---:|
+| UN Security Council Consolidated List | 2026-12-03 | `bb0be797ce9db1d1b3be1b257b84936ce64c1d99b50834ada1e209506cfe5556` | 1604117 |
+| UAE Local Terrorist List | 2026-05-12 | `83d46617a1f9cc8045fbec031a98aac568f5fd7e6f8d9670a5b53606dd87f858` | 1604118 |
+| OFAC Specially Designated Nationals List | 2026-12-02 | `9f16afc9ae4af5bd81f984ceccc81774dbd3218def62bcd553dfd1e3aea87274` | 1604119 |
+| OFAC Consolidated (non-SDN) List | 2026-11-04 | `f1dfd17b558e88b21ea3fc66d9b469973baf0e48d24352897e70f0847dbe22ac` | 1604120 |
+| EU Financial Sanctions Files (consolidated list) | 2026-11-27 | `f12da5aeef57e6df3c80cf1f16aede5a70641d279f53553810bdb545820e7938` | 1604121 |
+| UK Sanctions List | 2026-12-02 | `af8acf7d5babcc80b02c86bc699d09817b45e6c78ef025c22ec005ab8c4321a4` | 1604122 |
+
+## All snapshots, newest first (page 1 of 1)
+
+| List | Published | SHA-256 | Height |
+|---|---|---|---:|
+| UK-SL | 2026-12-02 | `af8acf7d5babcc80b02c86bc699d09817b45e6c78ef025c22ec005ab8c4321a4` | 1604122 |
+
+== page gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund/nominee:
+# Charterbook nominee
+
+> **Test deployment on the Onyx testnet.** Fictional nominee, test tokens without value. Not operated by any regulated firm. Unaudited code. Not an offer.
+
+[Nominee](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund/nominee) · [Nominee trail](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund/nominee:trail) · [The fund](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund)
+
+Investors hold fund shares here through pseudonymous sub-accounts. The fund applies all its rules to each sub-account. No investor wallet appears in the fund's register and no compliance outcome is published. Deposits and payments between wallets and this nominee are public; privacy grows with the number of investors per period. Investors trust the operator and the fund's reviewer to pay the right wallet, as with a custodian.
+
+- Pool: 0.000000 tUSD (deposits not yet placed, and proceeds not yet paid)
+- Sub-accounts holding shares: 1 · shares: 100.000000
+- Deposits received: 1 (1 lots) · payments made: 0.000000 tUSD
+- Operator: `g1j929j5lwsmwwt4etnynmny0fl6k5gnpk76ue8v`
+
+## Compliance attestations
+
+Each is the compliance officer's statement that every sub-account in that period's batch was screened against the public sanctions lists and approved. The commitment covers the batch and the list snapshots used.
+
+| Period | Commitment | Agent screening on file | Height |
+|---:|---|---|---:|
+| 1 | `0b96ab5db416b9150886fabfce4a4fbdd3f3d0aea6fd466eb7ad0b9235cac239` | yes | 1604146 |
+
+## Deposit
+
+Approve this nominee's address `g19xjmm390fkq4cngdz5m43tjeh9qs97wndjg4s2` on Test Dollar, then [deposit one lot](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund/nominee$help&func=Deposit&lots=1).
+
+
+== page gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:trail
+# Trail
+
+> **Test deployment on the Onyx testnet.** Fictional fund and parties, test tokens without value. Not operated by any regulated firm. Unaudited code. Not an offer.
+
+[Factsheet](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund) · [Terms](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:terms) · [Memorandum](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:memorandum) · [Desk](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:desk) · [NAV history](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:history) · [Sanctions lists](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:lists) · [Trail](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:trail)
+
+Every decision and settlement step, newest first. Page 1 of 2.
+
+| Height | Role | Event |
+|---:|---|---|
+| 1604166 | settlement | Period 2 settled: 0\.000000 tUSD subscribed, 10,119\.999527 tUSD redeemed, 300\.000000 shares in issue, NAV after settlement 30,449\.997983\. |
+| 1604166 | settlement | Performance fees on redemptions paid: 29\.999800 tUSD\. |
+| 1604166 | settlement | Redemption \#1: 10,119\.999527 tUSD paid, performance fee 29\.999800, 100\.000000 shares cancelled\. |
+| 1604166 | settlement | Fees paid: manager 0\.002605 \(management and set\-up costs\), administration 0\.000057, deposit bank 0\.000028\. |
+| 1604165 | reviewer | Period 2 NAV proposal 1 approved\. NAV per share 101\.499993\. |
+| 1604164 | administrator | Period 2 NAV proposal 1: gross 40,600\.000000, fees and expenses 0\.002690, NAV 40,599\.997310, NAV per share 101\.499993\. |
+| 1604161 | administrator | Period 2 cut\-off\. |
+| 1604160 | investor | Redemption request \#1: 1 lot\(s\), dealt from period 2\. |
+| 1604159 | reviewer | Outflow \#1 countersigned and paid: 15,000\.000000 tUSD to NOTE\-X\. |
+| 1604158 | manager | Outflow \#1 proposed: 15,000\.000000 tUSD to NOTE\-X\. |
+| 1604157 | settlement | Period 1 settled: 40,000\.000000 tUSD subscribed, 0\.000000 tUSD redeemed, 400\.000000 shares in issue, NAV after settlement 40,000\.000000\. |
+| 1604154 | settlement | Subscription \#3: 100\.000000 shares issued for 10,000\.000000 tUSD\. |
+| 1604154 | settlement | Subscription \#2: 100\.000000 shares issued for 10,000\.000000 tUSD\. |
+| 1604154 | settlement | Subscription \#1: 200\.000000 shares issued for 20,000\.000000 tUSD\. |
+| 1604153 | reviewer | Period 1 NAV proposal 1 approved\. NAV per share 100\.000000\. |
+| 1604152 | administrator | Period 1 NAV proposal 1: gross 0\.000000, fees and expenses 0\.000000, NAV 0\.000000, NAV per share 100\.000000\. |
+| 1604149 | administrator | Period 1 cut\-off\. |
+| 1604147 | nominee | Subscription \#3 placed: 10,000\.000000 tUSD in escrow\. |
+| 1604141 | compliance | Subscription \#2 approved\. |
+| 1604140 | compliance | Subscription \#1 approved\. |
+
+[Older](/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund:trail/2)
+
+Connection to <server> closed.
+PS C:\WINDOWS\system32>

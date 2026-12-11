@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<export xmlns="http://eu.europa.ec/fpi/fsd/export" generationDate="2026-11-27T12:03:46.168+01:00">
+  <sanctionEntity euReferenceNumber="EU.999.1" logicalId="1">
+    <subjectType code="person" classificationCode="P"/>
+    <nameAlias firstName="Séverine" middleName="" lastName="Dravenholt" wholeName="Séverine Dravenholt" strong="true"/>
+    <citizenship countryDescription="FRANCE" countryIso2Code="FR"/>
+    <birthdate birthdate="1981-12-30" year="1981"/>
+  </sanctionEntity>
+  <sanctionEntity euReferenceNumber="EU.999.2" logicalId="2">
+    <subjectType code="enterprise" classificationCode="E"/>
+    <nameAlias wholeName="Northmarsh Holdings"/>
+    <address city="" countryIso2Code="00" countryDescription="UNKNOWN"/>
+    <address city="Piraeus" countryIso2Code="GR" countryDescription="GREECE"/>
+  </sanctionEntity>
+  <sanctionEntity euReferenceNumber="EU.999.3" logicalId="3">
+    <subjectType code="person" classificationCode="P"/>
+    <nameAlias wholeName="Corvin Ashgrove Malleck"/>
+    <birthdate circa="true" yearRangeFrom="1958" yearRangeTo="1963" countryIso2Code="" />
+    <birthdate circa="false" year="1970" />
+  </sanctionEntity>
+</export>

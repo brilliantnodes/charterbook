@@ -1,0 +1,195 @@
+# The v12 regression tests run against the v11 code, 04 Dec 2026 00:54 Dubai. They are expected to FAIL here (and pass on v12).
+--- GAS:  1323885
+--- GAS:  1306581
+--- GAS:  1315233
+--- GAS:  1349841
+--- GAS:  1358493
+--- GAS:  1354167
+--- GAS:  1336863
+--- GAS:  1375797
+--- GAS:  1375797
+--- GAS:  1380123
+--- GAS:  1358493
+--- GAS:  1293603
+--- GAS:  1367145
+--- GAS:  1328211
+--- GAS:  1315233
+--- GAS:  1375797
+--- GAS:  1323885
+--- GAS:  1306581
+--- GAS:  1349841
+--- GAS:  1384449
+--- GAS:  1362819
+--- GAS:  1414731
+--- GAS:  1367145
+--- GAS:  1354167
+--- GAS:  1371471
+--- GAS:  1388775
+--- GAS:  1306581
+--- GAS:  1358493
+--- GAS:  1297929
+=== RUN   TestFindingTwoNearMinimumExitsArePaid
+first exit paid in full from cash: {Lots:0 Paid:0 Done:false}
+--- FAIL: TestFindingTwoNearMinimumExitsArePaid (0.00s)
+--- GAS:  2577945
+=== RUN   TestLastExitPrefersCarriedRequests
+the carried request goes first: fresh {Lots:0 Paid:0 Done:false}, carried {Lots:0 Paid:0 Done:false}
+--- FAIL: TestLastExitPrefersCarriedRequests (0.00s)
+--- GAS:  2778048
+=== RUN   TestLastExitSkipsWhatCashCannotCover
+skip the one cash cannot cover: {Lots:0 Paid:0 Done:false} {Lots:0 Paid:0 Done:false}
+--- FAIL: TestLastExitSkipsWhatCashCannotCover (0.00s)
+--- GAS:  2600261
+=== RUN   TestLastExitOnlyForRestsBelowLotPlusMinimum
+--- PASS: TestLastExitOnlyForRestsBelowLotPlusMinimum (0.00s)
+--- GAS:  1815841
+=== RUN   TestLastExitNeverPaysPartialRequests
+--- PASS: TestLastExitNeverPaysPartialRequests (0.00s)
+--- GAS:  1778558
+=== RUN   TestEveryNearMinimumExitIsPaidInTurn
+period 1: nobody paid
+--- FAIL: TestEveryNearMinimumExitIsPaidInTurn (0.00s)
+--- GAS:  2871935
+=== RUN   TestLastExitAboveTheGateIsBounded
+--- PASS: TestLastExitAboveTheGateIsBounded (0.00s)
+--- GAS:  3707216
+failed: "TestFindingTwoNearMinimumExitsArePaid"; failed: "TestLastExitPrefersCarriedRequests"; failed: "TestLastExitSkipsWhatCashCannotCover"; failed: "TestEveryNearMinimumExitIsPaidInTurn"
+FAIL    ./fundmath 	1.24s
+FAIL
+FAIL: 0 build errors, 1 test errors
+--- GAS:  499108
+--- GAS:  455848
+--- GAS:  477478
+--- GAS:  468826
+--- GAS:  525064
+--- GAS:  473152
+--- GAS:  477478
+--- GAS:  499108
+--- GAS:  507760
+--- GAS:  512086
+--- GAS:  512086
+--- GAS:  516412
+--- GAS:  473152
+--- GAS:  468826
+--- GAS:  503434
+--- GAS:  499108
+--- GAS:  494782
+--- GAS:  468826
+--- GAS:  451522
+--- GAS:  490456
+--- GAS:  460174
+--- GAS:  447196
+--- GAS:  425566
+--- GAS:  460174
+--- GAS:  442870
+--- GAS:  529390
+--- GAS:  477478
+--- GAS:  455848
+--- GAS:  503434
+--- GAS:  455848
+--- GAS:  516412
+--- GAS:  460174
+--- GAS:  490456
+--- GAS:  468826
+--- GAS:  434218
+--- GAS:  503434
+--- GAS:  563998
+--- GAS:  481804
+--- GAS:  486130
+--- GAS:  455848
+--- GAS:  520738
+--- GAS:  551020
+--- GAS:  542368
+--- GAS:  499108
+--- GAS:  468826
+--- GAS:  442870
+--- GAS:  451522
+--- GAS:  494782
+=== RUN   TestNearMinimumExitsNeverWaitForGood
+first exit paid in the first period: got 200000000, want 0
+a received about 20,000: want true
+second carried: got 2, want 1
+second exit paid in the next period: got 200000000, want 0
+b received about 20,000: want true
+nothing waiting: got 2, want 0
+the fund carries on: want true
+--- FAIL: TestNearMinimumExitsNeverWaitForGood (0.33s)
+--- GAS:  164663854
+--- GAS:  468826
+--- GAS:  442870
+--- GAS:  494782
+--- GAS:  507760
+--- GAS:  486130
+--- GAS:  499108
+--- GAS:  460174
+--- GAS:  460174
+--- GAS:  486130
+--- GAS:  503434
+--- GAS:  494782
+--- GAS:  503434
+--- GAS:  538042
+--- GAS:  546694
+--- GAS:  516412
+--- GAS:  559672
+--- GAS:  538042
+--- GAS:  507760
+--- GAS:  507760
+--- GAS:  503434
+--- GAS:  460174
+--- GAS:  442870
+--- GAS:  490456
+--- GAS:  460174
+--- GAS:  429892
+--- GAS:  468826
+--- GAS:  477478
+--- GAS:  455848
+--- GAS:  490456
+--- GAS:  486130
+--- GAS:  473152
+--- GAS:  533716
+--- GAS:  473152
+--- GAS:  455848
+--- GAS:  468826
+--- GAS:  447196
+--- GAS:  490456
+--- GAS:  494782
+--- GAS:  499108
+--- GAS:  451522
+--- GAS:  468826
+--- GAS:  460174
+--- GAS:  455848
+--- GAS:  455848
+--- GAS:  468826
+--- GAS:  464500
+--- GAS:  473152
+--- GAS:  525064
+--- GAS:  503434
+--- GAS:  486130
+--- GAS:  481804
+--- GAS:  520738
+--- GAS:  486130
+--- GAS:  477478
+--- GAS:  490456
+--- GAS:  490456
+--- GAS:  499108
+--- GAS:  464500
+--- GAS:  551020
+--- GAS:  499108
+--- GAS:  434218
+--- GAS:  464500
+--- GAS:  425566
+--- GAS:  416914
+--- GAS:  412588
+--- GAS:  494782
+--- GAS:  464500
+--- GAS:  503434
+--- GAS:  503434
+--- GAS:  460174
+--- GAS:  451522
+--- GAS:  490456
+--- GAS:  468826
+--- GAS:  442870
+failed: "TestNearMinimumExitsNeverWaitForGood"
+FAIL    ./fund 	2.45s
+FAIL
+FAIL: 0 build errors, 1 test errors

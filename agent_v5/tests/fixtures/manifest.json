@@ -1,0 +1,61 @@
+{
+  "downloaded_at": "2026-11-28T00:00:00Z",
+  "test_fixture": true,
+  "lists": [
+    {
+      "code": "UN",
+      "name": "UN Security Council Consolidated List",
+      "source": "test fixture",
+      "file": "UN.xml",
+      "published": "2026-11-28",
+      "sha256": "f7d12fa927a2964aa55a0a4f0696490b4c1969621e683d5cd730c8cc1db77036",
+      "bytes": 0,
+      "entries": 0,
+      "names": 0
+    },
+    {
+      "code": "US-SDN",
+      "name": "OFAC Specially Designated Nationals List",
+      "source": "test fixture",
+      "file": "US-SDN.xml",
+      "published": "2026-11-23",
+      "sha256": "44cc4094bbb8d57327e23bb0d9fa2d7d80210f5de03e7287f983ed07303a9854",
+      "bytes": 0,
+      "entries": 0,
+      "names": 0
+    },
+    {
+      "code": "US-CONS",
+      "name": "OFAC Consolidated (non-SDN) List",
+      "source": "test fixture",
+      "file": "US-CONS.xml",
+      "published": "2026-11-23",
+      "sha256": "626c9359f534177f14fe56ddc0e91e35df0ef9bbbb664d9f7c93ae2176405b4e",
+      "bytes": 0,
+      "entries": 0,
+      "names": 0
+    },
+    {
+      "code": "EU-FSF",
+      "name": "EU Financial Sanctions Files (consolidated list)",
+      "source": "test fixture",
+      "file": "EU-FSF.xml",
+      "published": "2026-11-27",
+      "sha256": "64f9ff000edf30ab1af137eb5564917ea01ead67f923f5a00e1ec61cb0041d96",
+      "bytes": 0,
+      "entries": 0,
+      "names": 0
+    },
+    {
+      "code": "UK-SL",
+      "name": "UK Sanctions List",
+      "source": "test fixture",
+      "file": "UK-SL.xml",
+      "published": "2026-11-26",
+      "sha256": "2315d31cedd837f8dee15d824bb4bb7aeac9eec57b07910060715a73aa7f84a4",
+      "bytes": 0,
+      "entries": 0,
+      "names": 0
+    }
+  ]
+}

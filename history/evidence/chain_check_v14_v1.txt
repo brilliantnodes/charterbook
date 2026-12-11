@@ -1,0 +1,24 @@
+# Charterbook v14 on Onyx: code on chain vs src_v14 (07 Dec 2026 13:20 UTC, tools/chain_check_v2.py)
+
+identical  gno.land/p/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook14/fundmath/fundmath.gno
+identical  gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook14/tusd/tusd.gno
+identical  gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook14/fund/api.gno
+identical  gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook14/fund/audit.gno
+identical  gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook14/fund/board.gno
+identical  gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook14/fund/compliance.gno
+identical  gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook14/fund/dealing.gno
+identical  gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook14/fund/lists.gno
+identical  gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook14/fund/nav.gno
+identical  gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook14/fund/notes.gno
+identical  gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook14/fund/outflow.gno
+identical  gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook14/fund/render.gno
+identical  gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook14/fund/requests.gno
+identical  gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook14/fund/roles.gno
+identical  gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook14/fund/settle.gno
+identical  gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook14/fund/setup.gno
+identical  gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook14/fund/state.gno
+identical  gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook14/fund/stray.gno
+identical  gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook14/fund/terms.gno
+identical  gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook14/fund/nominee/nominee.gno
+
+20 files identical to src_v14 (import paths mapped to g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook14), 0 different
