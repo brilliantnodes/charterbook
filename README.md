@@ -1,15 +1,25 @@
 # Charterbook
 
-**An investment fund whose rules are code.** Who can move the money, who may invest and how you are paid when you leave are written in Gno and enforced by the fund itself, live on the gno.land Onyx testnet. The manager can never move money alone. A screening agent checks each wallet that asks to invest, but it can only recommend: a human compliance officer decides. Every investor gets contract notes and monthly and annual statements, drawn by the same code.
+**An investment fund whose rules are code.** Who can move the money, who may invest and how you are paid when you leave are written in Gno and enforced by the fund itself, live on gno.land mainnet. The manager can never move money alone. A screening agent checks each wallet that asks to invest, but it can only recommend: a human compliance officer decides. Every investor gets contract notes and monthly and annual statements, drawn by the same code.
 
 ▶ **Demo video (2½ min):** [youtu.be/4RILlMAJi90](https://youtu.be/4RILlMAJi90)
 📄 **Article:** [When the prospectus runs: building a fund whose rules are code on gno.land](https://medium.com/@brilliantnodes/when-the-prospectus-runs-building-a-fund-whose-rules-are-code-on-gno-land-825f822a0aff)
 🧪 **Try it yourself:** [the sandbox fund](#try-it-yourself), about 5 minutes of commands, and your own contract note about 10 minutes later
-🔎 **The entry fund, live:** [factsheet](https://onyx.testnets.gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook15/fund) · [trail](https://onyx.testnets.gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook15/fund:trail) · [source](https://onyx.testnets.gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook15/fund$source)
+🌐 **The entry fund on gno.land mainnet:** [factsheet](https://gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund) · [trail](https://gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:trail) · [source](https://gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund$source)
+🔎 **The same code on the Onyx testnet, with a longer history:** [factsheet](https://onyx.testnets.gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook15/fund) · [trail](https://onyx.testnets.gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook15/fund:trail) · [source](https://onyx.testnets.gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook15/fund$source)
 
 [![The entry fund's factsheet on the Onyx testnet, drawn by the fund's own code](docs/factsheet_v15.jpg)](https://onyx.testnets.gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook15/fund)
 
-> Test deployment on the Onyx testnet. Fictional fund and parties, test tokens without value. Not operated by any regulated firm. Unaudited code. Not an offer.
+> Demonstration deployment on gno.land mainnet (chain `gnoland-1`), with a testnet copy and sandbox on Onyx. Fictional fund and parties, test tokens without value. Not operated by any regulated firm. Unaudited code. Not an offer.
+
+## See it in 60 seconds
+
+No wallet and no install needed.
+
+1. **Open the [mainnet fund](https://gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund).** The fund draws its own factsheet: NAV per share, holdings, roles, and how many compliance decisions followed an agent screening.
+2. **Open its [trail](https://gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund:trail).** Every decision with its block height and role: the agent's screening, then the officer's decision; the manager's payment proposal, then the reviewer's approval.
+3. **Watch the [2½-minute video](https://youtu.be/4RILlMAJi90)**, or read the [article](https://medium.com/@brilliantnodes/when-the-prospectus-runs-building-a-fund-whose-rules-are-code-on-gno-land-825f822a0aff).
+4. **Want to press the buttons?** Use the [sandbox fund](#try-it-yourself) (testnet, free GNOT). The first call takes a minute; a script plays the officer, administrator and reviewer, so your subscription settles in about 10 minutes.
 
 ## Why gno.land
 
