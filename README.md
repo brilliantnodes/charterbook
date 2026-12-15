@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/brand/charterbook_logo_v4.png" alt="Charterbook logo" width="180"></p>
+
 # Charterbook
 
 **An investment fund whose rules are code.** Who can move the money, who may invest and how you are paid when you leave are written in Gno and enforced by the fund itself, live on gno.land mainnet. The manager can never move money alone. A screening agent checks each wallet that asks to invest, but it can only recommend: a human compliance officer decides. Every investor gets contract notes and monthly and annual statements, drawn by the same code.
